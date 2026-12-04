@@ -1,6 +1,6 @@
 import datetime as dt, json, pathlib, urllib.request, urllib.parse, xml.etree.ElementTree as ET, hashlib, concurrent.futures, email.utils
 P=pathlib.Path("data/property-news.json")
-queries=[("파주·운정","파주 운정 부동산 개발 분양"),("분양·공급","파주 운정 LH 토지 공급 낙찰"),("공장·창고","파주 공장 창고 산업단지"),("상가·사무실","파주 운정 상가 상권"),("정책·시장","국토교통부 부동산 정책 실거래"),("해외 부동산","global real estate property market CBRE JLL"),("해외 프롭테크","real estate proptech AI modular homes")]
+queries=[("파주·운정","파주 운정 부동산 개발 분양"),("분양·공급","파주 운정 LH 토지 공급 낙찰"),("공장·창고","파주 공장 창고 산업단지"),("상가·사무실","파주 운정 상가 상권"),("정책·시장","국토교통부 부동산 정책 실거래")]
 def collect(q):
     cat,term=q
     lang="en" if cat.startswith("해외") else "ko"
@@ -19,7 +19,7 @@ def collect(q):
         out.append(dict(id=key,title=title,url=link,source=source,date=date,category=cat,score=5 if cat in ["파주·운정","분양·공급","공장·창고"] else 4))
     return out
 old=json.loads(P.read_text()) if P.exists() else {"items":[]}
-items={i["id"]:i for i in old.get("items",[])}
+items={i["id"]:i for i in old.get("items",[]) if not i.get("category","").startswith("해외")}
 errors=[]; count=0
 with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
     jobs={pool.submit(collect,q):q[0] for q in queries}
