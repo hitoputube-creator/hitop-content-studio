@@ -1,6 +1,6 @@
 import datetime as dt, json, pathlib, urllib.request, urllib.parse, xml.etree.ElementTree as ET, hashlib, concurrent.futures, email.utils
 P=pathlib.Path("data/property-news.json")
-queries=[("파주·운정","파주 운정 부동산 개발 분양"),("분양·공급","파주 운정 LH 토지 공급 낙찰"),("공장·창고","파주 공장 창고 산업단지"),("상가·사무실","파주 운정 상가 상권"),("정책·시장","국토교통부 부동산 정책 실거래")]
+queries=[("파주·운정","파주 운정 부동산 개발 분양"),("분양·공급","파주 운정 LH 토지 공급 낙찰"),("공장·창고","파주 공장 창고 산업단지"),("공장·창고","파주 산업단지 지정 변경 분양 입주 고시"),("공장·창고","파주 운정테크노밸리 법원산단 캠프스탠턴"),("상가·사무실","파주 운정 상가 상권"),("정책·시장","국토교통부 부동산 정책 실거래")]
 def collect(q):
     cat,term=q
     lang="en" if cat.startswith("해외") else "ko"
