@@ -1,6 +1,10 @@
 name: Property news collection
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - 'scripts/collect_property_news.py'
+      - '.github/workflows/property-news.yml'
   schedule:
     - cron: '17 22,6 * * *'
 permissions:
