@@ -1,5 +1,6 @@
 {
-  "updated": "2026-12-05T14:49:57.891796+00:00",
+  "updated": "2026-12-05T14:52:03.933075+00:00",
+  "lhOfficial": false,
   "errors": [],
   "items": [
     {
@@ -216,6 +217,15 @@
       "source": "시사통신",
       "date": "2026-12-03T08:51:55+00:00",
       "category": "시장·거래 동향",
+      "score": 4
+    },
+    {
+      "id": "af0c82c1c91f59d670c691b0",
+      "title": "부동산 하락장 시그널? 2년 8개월 만에 꺾인 서울 집값",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xYlpSMzlDSHo2SjUtQnRJNXhfZGl2cUNLRkpmcDhzbkh3QVhrTGJuOUZrYUpUX2taYU5GWjFJWXNrcWtYVDR2U2plY0RsbWFJT1JxTkQwSno?oc=5",
+      "source": "네이버페이 머니스토리",
+      "date": "2026-12-03T08:45:16+00:00",
+      "category": "정책·금융",
       "score": 4
     },
     {
@@ -442,6 +452,15 @@
       "date": "2026-12-02T01:43:00+00:00",
       "category": "시장·거래 동향",
       "score": 4
+    },
+    {
+      "id": "163aec8570bd116562e5a09f",
+      "title": "손배찬 파주시장, 평화경제특구 지정 잰걸음…예정지 개발 여건 살펴",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbnAzMU1DNFlidTBYekpzSUF5NXRTdmN1SGo0Mmt0bUcwZ3JKb3J6S3I3d0lmOFZWRmdPUjRuM1J6OGZNNEZick1KcjluWnQ5TEFieTVoR3VjUQ?oc=5",
+      "source": "파이낸셜뉴스",
+      "date": "2026-12-02T00:31:48+00:00",
+      "category": "파주 소식",
+      "score": 5
     },
     {
       "id": "4f0c1fd8405b484fc9ba0955",
@@ -1038,6 +1057,15 @@
       "score": 5
     },
     {
+      "id": "490367d85c3520e12809b458",
+      "title": "파주시, 운정~인천공항 직통길 열린다…내년 1월 운행 목표",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GR3g3dDZYMjhwUzdQUFVqNDlYSWtjdERMY29qYmFVU1hDYXROVm1kcVFyV3MwRTdxMUxBSDVQalFZMWhxbmlGZEZqZVJ5RVctMWdmNVl3?oc=5",
+      "source": "위키트리",
+      "date": "2026-11-23T23:30:00+00:00",
+      "category": "파주 소식",
+      "score": 5
+    },
+    {
       "id": "dddb47596644c84bb046b112",
       "title": "경의중앙선에 갈라진 파주 운정·야당…철도 지하화로 도시 연결 물꼬",
       "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rM2V6ejdwamdSZnBQSkxuUWsyWUY4d3pENEQ0SkdzMmstdy0xWktwZU5CbWVVYVdhZ21hYWJrTWVwQUQ4M0dsSl9MdEVfMGNyOUZCNV9vTTVvVUc4UTVfc1Vtb0YtcU5pMUxXcU1Pdms?oc=5",
@@ -1330,6 +1358,15 @@
       "title": "파주시, 인공지능·첨단제조 중심 '평화경제특구' 지정에 총력",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83N1pwanpEMXNLSkhzTFZjUEFha202WlVpRXNXcF9sWHdveTZQNHF5VzY0NWxwWkwxREJmdkpmU0x6WFBHTGhHSHV3YTNRQUMyZ1ZsRjUxZHdmLWVOT2V6UnpYeDZPeEk?oc=5",
       "source": "파주에서신문",
+      "date": "2026-11-16T08:00:00+00:00",
+      "category": "파주 소식",
+      "score": 5
+    },
+    {
+      "id": "5d924d628b9403db72da61a9",
+      "title": "파주에 GTX 역 하나 더?…市, 차량기지 승하차시설 건립 추진",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZkYxd0JxdDk0VVZrV0xadGIzU3lQNV9rUVp1MDdLWU03cXoxNWEwbkRYSHM3T1ZIZ2UwRWxGZXJycGd5ZW1YalNBN3VlMHBCem5iNTFhVldDQzlmVjRFcDZqdkdrVHN6eS15Nm9zREV5Y0VYb3M5cm1EQUx0c2puRQ?oc=5",
+      "source": "이데일리",
       "date": "2026-11-16T08:00:00+00:00",
       "category": "파주 소식",
       "score": 5
