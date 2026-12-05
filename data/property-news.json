@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T14:22:12.648252+00:00",
+  "updated": "2026-12-05T14:49:57.891796+00:00",
   "errors": [],
   "items": [
     {
@@ -76,7 +76,7 @@
     },
     {
       "id": "37a7dfeac61c942d90929843",
-      "title": "내년에도 가계대출 총량서 집단대출 제외 가닥…실수요자 고려 |",
+      "title": "내년에도 가계대출 총량서 집단대출 제외 가닥…실수요자 고려",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1PQ0k0THNTWkRSUE9xWGhQMnJjTWRaR0pqdE1UZ1YxNXdhUDkwYnRHclIzbmREcmRxOVFLR1V3ek10TTR4QkViWVpUd3J6SWRCQllmcWRIN1Fiam1uQzJXWmlxM2lHODJOZ0VGaFNQamFLbnpQ?oc=5",
       "source": "연합인포맥스",
       "date": "2026-12-04T01:12:37+00:00",
@@ -138,29 +138,11 @@
       "score": 4
     },
     {
-      "id": "985a8657c0ab4ae0de79fef6",
-      "title": "＂엎친 데 덮친 격?＂…＇아들 불륜 논란＇ 홍서범, 상가 임대·딸 가게도 결국",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBGb2dSUjhxU2VZSl9kOEs0TWpFUkdPZUFzcS1ieHpNb2VNUldmcjNlbFlWZndfa0RZeGlZWnI2ZjdUVjBNZVQ3RVFNU0pJTDVEUWJjNGtieFRXZFBwaC05bnBqRkMzZGN6d2pWZXVJaFBOQTZXbGlB?oc=5",
-      "source": "한국경제TV",
-      "date": "2026-12-03T21:20:00+00:00",
-      "category": "시장·거래 동향",
-      "score": 4
-    },
-    {
       "id": "40f68f85625d09ad7397b29c",
       "title": "아파트 거래절벽에 재개발까지 연쇄 충격…입주권 프리미엄 수억 원 하락",
       "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBwc3gydHdLNGRGUlNFTkFSYUdiUXdENzRUMTlnM21FX3NpVzZQaHhZOUhwcy0tWXVucDQ2ODY2akNfNlpvSlE3d3M4U05VenVXTldn0gFTQVVfeXFMUHBzeDJ0d0s0ZEZSU0VOQVJhR2JRd0Q3NFQxOWczbUVfc2lXNlBoeFk5SHBzLS1ZdW5wNDY4NjZqQ182Wm9KUTd3czhTTlV6dVdOV2c?oc=5",
       "source": "서울경제",
       "date": "2026-12-03T21:07:00+00:00",
-      "category": "시장·거래 동향",
-      "score": 4
-    },
-    {
-      "id": "b543f5adb283ac399e23c9ed",
-      "title": "'아들 외도 논란' 홍서범, 딸 가게마저 폐업…일산 상가 임대도 난항",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9NV2RyTnpHcTdsTTBXbVgwNnMtVjBlaFJqWUY5RThXQ0hxQ29jaFFJVkh0Qnhxelh2SVZMdDZsX0c5a2Z3bm1pZDNXQjFIYTN3UUZKT3AydVE0QzZm?oc=5",
-      "source": "부산파이낸셜뉴스",
-      "date": "2026-12-03T20:29:00+00:00",
       "category": "시장·거래 동향",
       "score": 4
     },
@@ -171,6 +153,15 @@
       "source": "파주시대",
       "date": "2026-12-03T14:29:00+00:00",
       "category": "파주 소식",
+      "score": 5
+    },
+    {
+      "id": "5287f2525779018b2ee37348",
+      "title": "LH, 서울 인접 구리 갈매역세권 125필지 공급…5년 무이자 분납 적용",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tQk14YWZDSDhSNzZadkhCQUdOa3VMUldkaUZZeFk1SDcxYVJvMEJ1a3IxMm5JcmEzZzF1b1RnNmhxb2RnUGFIQ1lJWlA0UzZJNWJJRlhPWHEzNW5LNFVNSnoyUG8?oc=5",
+      "source": "베타뉴스",
+      "date": "2026-12-03T12:54:56+00:00",
+      "category": "LH 토지공고 (경기)",
       "score": 5
     },
     {
@@ -192,6 +183,15 @@
       "score": 4
     },
     {
+      "id": "e789dfe1fdd2ab47f4d86160",
+      "title": "LH 경기북부, 구리갈매역세권 단독주택 등 125필지 공급",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBlTVFWaWtmajZyUDBCSW53TTZjYXktVUd5a09pUndyU2V4b1lkaGdzMG03VHdaLUlXRXU1cER3THpQM1ZScS1zZnB1T0U0TWNxUTBxazZLcTRRWFIyUlZONy1tVER2QmIza201OTRR?oc=5",
+      "source": "중부일보",
+      "date": "2026-12-03T09:35:00+00:00",
+      "category": "LH 토지공고 (경기)",
+      "score": 5
+    },
+    {
       "id": "3eb9fd75369e8efff491ca4c",
       "title": "프리미엄 수억씩 떨어져…고가 재개발 시장도 ‘흔들’",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvSW5oaE83dm93c0xjS0toTkEyVnNzSzU1cHVOcXlleHJwbnJuUUtwa0hWQnJoeWpKUXZXa1dlNFNEZmhkQ1VreWJFNmRyX3ZGT3fSAVNBVV95cUxQeER5NmVrOG9LMkxlQ2VwMmg1TXVkdzZ0Z08yaEFsQklFRkNBa3VTcHhvUkhnelZVaDJmMWM4WFBwamwzOEZYWEF6cTlvOEZfdS1fOA?oc=5",
@@ -199,6 +199,15 @@
       "date": "2026-12-03T08:58:42+00:00",
       "category": "시장·거래 동향",
       "score": 4
+    },
+    {
+      "id": "d6ca0155aff54db075e5f9b1",
+      "title": "LH, 구리갈매역세권 단독주택·근생용지 등 125필지 공급 중",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11XzljNUxhNkkwM2pxZVZJUkRuenFvc3RlUFY0Y20zYUVPLVc1d2F6U0ZsaU5zNHUwbmNLaGItN2hrMldlTzJWUmczeTRLUy1VcmFMUDd0bHJWOEJLejQ3ZXZLNHh5MFQtN1dHTklLQXE?oc=5",
+      "source": "인천일보",
+      "date": "2026-12-03T08:58:00+00:00",
+      "category": "LH 토지공고 (경기)",
+      "score": 5
     },
     {
       "id": "d79aaa720c993a46686718d1",
@@ -246,6 +255,15 @@
       "score": 4
     },
     {
+      "id": "2e89dcc88a3deeefecee6d4d",
+      "title": "LH, 구리 갈매역세권 125필지 선착순 공급…5년 무이자 분납·토지리턴제 적용",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9WbXVlV2dGeWpDcmVtN2RaVTNadlFkZ1pRdjBFbGJPV0dNTmlYUW5OYUpNWEVkOHFmUzM4NW9EZmhKUUdCRWg3eTRMelJNbDVmdEpMT1NoX0xOMzlaS3hj0gFuQVVfeXFMTTlJQVZsZ1JLbkRlbkRhaUUwTUx6NXE0MUFhZkFxb3lud00zQ3h3QW50U2ZtRkQyNVczNWhrQXozSXluX2dwNkR2R2RFcnRQeURFSnZZTF9LaVdoTFptWW1oWS1UVnBoSDIxWlVxUkE?oc=5",
+      "source": "한국건설경제뉴스",
+      "date": "2026-12-03T06:03:48+00:00",
+      "category": "LH 토지공고 (경기)",
+      "score": 5
+    },
+    {
       "id": "ada0fa553a32d497361be2b5",
       "title": "강남3구 아파트 매물 증가…직전 실거래가보다 수억원 낮은 호가 속출",
       "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CWEVLMHlLOGJ2eU10emZjc3RheWx1cVZKR1JqRHZydmdpOFhPRjJPdGlWVHRYdE9MLVIyTktrbXlGWTROVnA1Ym9vS1ZWczNtV0x3VXhTVE5aNFZRUlpLaDJudXhXT19hWFh1Mw?oc=5",
@@ -291,6 +309,15 @@
       "score": 4
     },
     {
+      "id": "64e67d82e9e01ca1de155f45",
+      "title": "LH 경기북부, 구리갈매역세권지구 용지 선착순 분양",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9TR1h0SnNxT1pxZjlWWEkzVDlhV2xmcGVOSFVyV0ljYjNqUnhXX1Y0OTNqbW9QaWd1amdEOFI2Z3ZERmdiR0NOZWplejVnX0JfVkZmd0pBdmNqUUtMMGpqQmxMZnc5UUVjVWQwWmtZcw?oc=5",
+      "source": "기호일보",
+      "date": "2026-12-03T04:42:00+00:00",
+      "category": "LH 토지공고 (경기)",
+      "score": 5
+    },
+    {
       "id": "a353909ee85f2c9cd1f2b732",
       "title": "주담대 위험가중치 : 내년부터 대출 한도·금리가 달라질 수 있어요",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE93WG81WHVIbjJsUktQd0hmZGFwS3ZFTEVkeGUzUGhkbHF2MFdMOW1VWi14N202bEpRbmhBQVRFb0o1SlNnclU4N1ZRLXNHRWdyZ1E?oc=5",
@@ -298,6 +325,42 @@
       "date": "2026-12-03T03:45:32+00:00",
       "category": "정책·금융",
       "score": 4
+    },
+    {
+      "id": "e9a14ed921c82e61d4a40faf",
+      "title": "LH, 구리갈매역세권 단독주택·근린생활시설용지 등 125필지 공급",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9BcFltOFczdDhYUzk0OUhWVmtJU2I1OXdHZGNoUEF3MGlrQnktSlNPQ3haNkMyZ1JLQnI3WXM0em1IcmJ1UW1sVlZmcFo2WHhfUG82RHBRUnlUbzVmV0E0NlViUnJ2NmYz0gFsQVVfeXFMTUJWbVl5VER2ZktHU2QyZmZ2SFVvUmJkLThTSXN0b2VjV0NaQ1M5TEpodk1hWE9vbC1DTFFMVzRCS2c1TXlqUWozOHFaR24wUDNjNjRndlZaVEdQeHpPVTB0R1V1WGZNT3JyalF3?oc=5",
+      "source": "리얼캐스트",
+      "date": "2026-12-03T03:10:52+00:00",
+      "category": "LH 토지공고 (경기)",
+      "score": 5
+    },
+    {
+      "id": "c7632030df1bfc57fd558f90",
+      "title": "LH, 구리갈매역세권 토지 125필지 공급…5년 무이자·18개월 거치",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OS0NkM1VkWXgwTDluRnNRV29hUzN5ZElfOTdCVWJ5M3JhZnBkYXdkSDNjblJNNElvaGdMTElIa2RCNkRsTUxyTGNuTTE2ZWZkc3dtelQyODFlMUE?oc=5",
+      "source": "경기일보",
+      "date": "2026-12-03T02:49:13+00:00",
+      "category": "LH 토지공고 (경기)",
+      "score": 5
+    },
+    {
+      "id": "ea0f13e6da8cfe0634583964",
+      "title": "LH, 구리 갈매역세권 단독주택용지 등 125필지 공급",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRTW4xWUFUdEVHai1iRFFrVGlhZmhkQW40dTdkc1VQcTRaU3hwbmlMMEg1RlhTeXBFOFJKdUFSdUxoWXNMekpnRFhUVlgwU2xmcHRkNkhnQXhfYlQ1aGZwaNIBYEFVX3lxTFBRTW4xWUFUdEVHai1iRFFrVGlhZmhkQW40dTdkc1VQcTRaU3hwbmlMMEg1RlhTeXBFOFJKdUFSdUxoWXNMekpnRFhUVlgwU2xmcHRkNkhnQXhfYlQ1aGZwaA?oc=5",
+      "source": "연합뉴스",
+      "date": "2026-12-03T02:03:57+00:00",
+      "category": "LH 토지공고 (경기)",
+      "score": 5
+    },
+    {
+      "id": "d7757afe2007c08e2171ea2e",
+      "title": "LH, 서울인접 '구리갈매역세권' 토지공급…3.8만㎡ 규모",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE14aUxQSUFxYm5xU3VfRmswb05HSnFwVGpnZGlUSnYwZ05jUXllZlFheXlwcTJjSDRYMTRJT0VZV3R1UThZaTlISXJyTEFzamVmQ2kweTlkNlBMaFktbjFJetIBeEFVX3lxTE45SjF5czB2YjBsNGhnaGdFbmlIU1dFd0ZUQmVXSjduMFUyOTh2NF9xbm9tWTBFcWFFWUU4czJSRGpDd2lvWnduaHdKU1NWdzRvejlMTWJCS2tWcEp1QmZZOTZHc0h0ejFMQjZoOVA0Wm1RdU9MRzUtSQ?oc=5",
+      "source": "뉴시스",
+      "date": "2026-12-03T01:22:06+00:00",
+      "category": "LH 토지공고 (경기)",
+      "score": 5
     },
     {
       "id": "be01b77dcb8ddc884ad5d399",
@@ -549,6 +612,15 @@
       "source": "뉴스핌",
       "date": "2026-11-30T06:41:00+00:00",
       "category": "시장·거래 동향",
+      "score": 4
+    },
+    {
+      "id": "3cb98a8ddc4bcafbff1d8533",
+      "title": "[브릿지 부동산포럼] “수도권 수요 분산이 근본적 집값 대책”…국토·건설산업 대전환 필요",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBsNjZ5RWxmZlFmQmVXaHZNOUxkNFdEWHBnal95cTJXRF95VjA5TFhROWp3Yl94bWlnN1FlNzB6QllsbGplU0NrQWpobU8xNEI2enZLelozTVNxdw?oc=5",
+      "source": "브릿지경제",
+      "date": "2026-11-30T06:16:00+00:00",
+      "category": "정책·금융",
       "score": 4
     },
     {
@@ -885,6 +957,15 @@
       "score": 4
     },
     {
+      "id": "bc42040901f554f449cc208d",
+      "title": "파주청년창업지원센터 입주기업 3개사, 중기부 ‘모두의 창업’서 사업성 인정 받아",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE45Y09GaWJaNF9PMkZQZk05S1lhVWlMUzhCUWIweXRQTzNWUGktOXc3cnhsWE9BbVd0NVpSN0l3NnFOVU9uX0cteUUwMA?oc=5",
+      "source": "파주시대",
+      "date": "2026-11-25T10:41:00+00:00",
+      "category": "파주 소식",
+      "score": 5
+    },
+    {
       "id": "4f05e821d45f9db828ce5ca3",
       "title": "“4개월 안에 비우면 30% 더 준다”… 공공택지 보상 협조장려금 신설, 지장물 1억 보상이면 최대 3000만원 추가",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5rUTR1VDhvQy0yc0h2ZGhxQ083Z3RqWVkxMDEzWTZsbmY1c2xNWFBVeEUtY05IdUx6eC15Wk5Bd0stZnQtUDN3TGItTE9qVERka1paUmptYXNEcFFWel9NQUw4RG5SV3YyTGlhdGRjeWhKVlU?oc=5",
@@ -1209,6 +1290,15 @@
       "score": 5
     },
     {
+      "id": "c470c22533c7b2144a0ff8a6",
+      "title": "“파주 평화경제특구, 지역 경제 활력”",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DbHhNT1pvMW9SWHlBU0F2ZWRpd0JnVFgwT3ZuaFhvbXg0Z0xLLTE5Yi1sbl9vTEVtRXNJeC1yRVhfWEZFLWpEaENLX2dBV3JOSVBTdGtzVE56dlFzRWxRTXlpNGprNkdYcE9rdVdINDk?oc=5",
+      "source": "인천일보",
+      "date": "2026-11-18T08:00:00+00:00",
+      "category": "파주 소식",
+      "score": 5
+    },
+    {
       "id": "9225cc9924ae04e1858a24ce",
       "title": "김순현 도의원 행감 심층 분석 -파주 4대 철도 현안, 계획 반영 넘어 실현 가능성 따져야",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBQclV6WWNIZEt6Q0c3Rm9vcWl2VTBIZXM4NE1Vdk1oMFZHLVFxbXN4QnhaQ185VU4wX1JhMzRIUm9EUFdaSGFUYlRWdzk1cDlDNEVVUW15VHdiVWE0aFRVbWFxeWpKT3M?oc=5",
@@ -1362,6 +1452,15 @@
       "score": 5
     },
     {
+      "id": "b1346f522fffc42c2452b6ca",
+      "title": "김순현 경기도의원, 파주 똑버스 대기시간 개선·택시 증차 기준 재검토 촉구",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GZUR6UUE1Q2plMzVheHhrY0hGNVRUZ1UwSE1Nb213ZnNidDY2a1VhenY0YUFQRHlqM3M3RnRrWUJraVBlZjNlSTVDRVJVLVlXeTRkQUdERVNHY2g4WmRRbk8wZ3hmWjBQQXBwUzR3?oc=5",
+      "source": "전국매일신문",
+      "date": "2026-11-11T08:00:00+00:00",
+      "category": "파주 소식",
+      "score": 5
+    },
+    {
       "id": "f0885baa417f44e173f1f7e0",
       "title": "파주운정신도시연합회, 파주시 단독진료권 유지 촉구 성명",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45OFF1NF9LNWRBRzZFS3gzWWRyRlBWWnhHWERhUEpWS1YtVjRGWW9UQTkyZ0JuTm1paUU3RVhUcC1pLXZtY1REV0ZfSjVSWFh5Qjg5NEFUVHZBMFU?oc=5",
@@ -1398,12 +1497,57 @@
       "score": 5
     },
     {
+      "id": "3583427411c0630d7e7d726c",
+      "title": "LH 경기북부, 의정부우정 단독주택용지 등 68필지 공급",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qWl84anNsT1BuQ1RmZFBiWjFlSHkycFZENzdheDUtTGRMNFZGR3JpaEZpRXU1Q0xhN2IwRURZdjE4Rm5fem1nZk43UWV4TXByc3VidEhqQXFOX1U?oc=5",
+      "source": "경기일보",
+      "date": "2026-11-08T08:00:00+00:00",
+      "category": "LH 토지공고 (경기)",
+      "score": 5
+    },
+    {
       "id": "b0bb4ea09cc19c133ec3cc21",
       "title": "경기도의원 5인, 운정신도시 119안전센터 건립 촉구 간담회 개최",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGY0ZrRzFlQUNNRXN4SDdSNUtmZmFINEk4Vk9IcFd1Y0pXMGkwaGNGYVRkQmNiQ09oWUJCZkpDUHlwanNmcmc2a0NTUGJzTzJBQ1ZvSG1oaU43OXgzQi00aGFWcXczRTQ?oc=5",
       "source": "파주에서신문",
       "date": "2026-11-06T08:00:00+00:00",
       "category": "파주 소식",
+      "score": 5
+    },
+    {
+      "id": "096300b1f6a41a0a8e9d43a0",
+      "title": "LH, 의정부 우정지구 단독주택용지 등 68필지 공급",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40UGItamtQX2tIUE5LbXU4cTYxejZ2WktFYTFHenhsYVAyalVfQjFVVS1Nc0JCWG5EZlE2cE4ySXZJVURuN0ZpVHNVbDhXbkNYckE?oc=5",
+      "source": "매일경제 마켓",
+      "date": "2026-11-06T08:00:00+00:00",
+      "category": "LH 토지공고 (경기)",
+      "score": 5
+    },
+    {
+      "id": "ae14a3e4b59a2e9ad9ad89bb",
+      "title": "LH, 의정부 우정지구 68필지 공급…단독주택용지 3.5억원부터",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5kV0F0MHVCRG01bFBTajZHcXNqSHprcnlvNW9JbG9HSU5mYncwYkJhTHhrREgtUVVLRktvVGM2RXMxZU1GWWVEVVNZd3JlWTlRMjFoWktPcXRLalNpZll4QWZmaEg?oc=5",
+      "source": "베타뉴스",
+      "date": "2026-11-06T08:00:00+00:00",
+      "category": "LH 토지공고 (경기)",
+      "score": 5
+    },
+    {
+      "id": "452dbfc93c889161198354e7",
+      "title": "LH, 파주운정3지구 업무복합용지 공급…GTX-A 초역세권",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LMHNyQ3ZSODBKQkZfMEFIMW02UjZDQ1Z1VXhPOGRhbjM0NXJudWY3YXh5aVVPVXNGQ3d5V1N4bTRQTXgwMUZrQ1JGR2ZyNTN3aWtlTlZRWWkweXfSAWBBVV95cUxOM21Pa2dMNW82MDNlZUJuaDk0ZTlabEJiTGtobUNzUmtuUDhIS2c5UmVxYjZhZzIwazRkSl9TVE9hWjk5cnBtcXB3UjJYNTFNVkticEhSMlotcjFVejB2SnY?oc=5",
+      "source": "연합뉴스",
+      "date": "2026-09-30T07:00:00+00:00",
+      "category": "LH 토지공고 (경기)",
+      "score": 5
+    },
+    {
+      "id": "c51403a9674b85644d97c3d7",
+      "title": "LH, 파주운정3지구 GTX-A 역세권 업무복합용지 ‘F10블록’ 공급",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1wdG1nenpIeVREcnRLZ3dTdHdjYnJBU3FxMVN1dng2ZzROWkNlRHFQNnp4US1XQXJOZkhHaUZ3ZHR5VW11VnF1NFJIcTRKeFBCSVd2dnBn?oc=5",
+      "source": "헤럴드경제",
+      "date": "2026-09-30T07:00:00+00:00",
+      "category": "LH 토지공고 (경기)",
       "score": 5
     }
   ]
