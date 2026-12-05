@@ -1,8 +1,19 @@
 {
-  "updated": "2026-12-05T14:52:03.933075+00:00",
+  "updated": "2026-12-05T15:42:00.772385+00:00",
   "lhOfficial": false,
-  "errors": [],
+  "errors": [
+    "LH 공식 API: HTTPError"
+  ],
   "items": [
+    {
+      "id": "05be19d4f9c15ca49d4b7e92",
+      "title": "팔려고 내놔도 팔리지 않는 ' 국가산업단지공장’ 해결방법없나",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA0Vzh2eWRnVHQyelRzMHZXalNQRWRKZmpQdU9wYmNWdG52S25zcE1BZ0stcTNTZktiSl9SOXFwQzk2ZTFJRjFKLXJPN3VtWUl2eHlPelRETjRmQTRGQTBVdWRNTQ?oc=5",
+      "source": "경북 탑 뉴스",
+      "date": "2026-12-05T11:06:08+00:00",
+      "category": "시장·거래 동향",
+      "score": 4
+    },
     {
       "id": "0252fb6676dbf20b1c9756f7",
       "title": "호가와 실거래가의 간극, 진짜 집값은 얼마인가?[손바닥부동산]",
@@ -427,6 +438,15 @@
       "score": 5
     },
     {
+      "id": "68c759c573e9674b1d20adbb",
+      "title": "이기형 김포시장, 국토부장관 만나 김포 공공주택지구 교통·자족기능 대책 촉구",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpWS1yNzBfS3Y3YmV1NUNTU0s4TFBYazFGb1lFWll3NkVVWUhuU2M0NW1mS2NiSG54UnB2SXFRcTNrNzhNbVppMVZnYWl0dXl3SGdlY0E2SzZDcU10cDVtdUxVVTBVVGNsY2k1N0Z3?oc=5",
+      "source": "국제뉴스",
+      "date": "2026-12-02T08:00:00+00:00",
+      "category": "정책·금융",
+      "score": 4
+    },
+    {
       "id": "8067368d9ff01899345d75ac",
       "title": "성남시의회 국민의힘협의회, “부동산 규제 정상화와 주거 사다리 복원으로 분당 재건축·성남 원도심 정비사업에 활력을”",
       "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE92VE03TGs2N2x0NzFuVkJpeWVXeC1tNzJpTFNNa0JDODgzOUd1aUJ2bmhmSDVXeWJGa0lVd1FLTGotLUk?oc=5",
@@ -478,6 +498,15 @@
       "source": "네이버 프리미엄콘텐츠",
       "date": "2026-12-01T21:00:00+00:00",
       "category": "정책·금융",
+      "score": 4
+    },
+    {
+      "id": "2bcb6a53453653f1e672a532",
+      "title": "서울 아파트만 웃는다… 경매 시장 극과 극",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9vNTZjUWstLXVzUTd1bERQdFBIYWJUNWY1Wkc3STVBM1BKT2dNRWE3T3BQTTdIaDhZNENPWmd4b0IxdWoxVFdoa0k4LV9EWW5leEkzNGM2cmJtRlRtQkhlQTV5UmZxNHkz?oc=5",
+      "source": "한경매거진",
+      "date": "2026-12-01T21:00:00+00:00",
+      "category": "시장·거래 동향",
       "score": 4
     },
     {
@@ -631,6 +660,15 @@
       "source": "뉴스핌",
       "date": "2026-11-30T06:41:00+00:00",
       "category": "시장·거래 동향",
+      "score": 4
+    },
+    {
+      "id": "e1f380c0f779bb664a5df12c",
+      "title": "대출 총량규제 헌법소원…조정훈, 첫 청구인 확보",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1SSWJScFRaQVYyOHY5RUZOQmVMY1lFcUp0a0VpeVh3YWEzWEhQUUNOUmlQV29ma0hpUGF0RW1hZy02Vmd1NlNyZURLUGdZc0hGaVMtNmcxWEt6YjdfS1VReA?oc=5",
+      "source": "뉴스토마토",
+      "date": "2026-11-30T06:33:40+00:00",
+      "category": "정책·금융",
       "score": 4
     },
     {
