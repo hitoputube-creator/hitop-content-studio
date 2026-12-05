@@ -21,6 +21,8 @@ jobs:
         with:
           python-version: '3.12'
       - run: python scripts/collect_property_news.py
+        env:
+          DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
       - run: |
           git config user.name "hitop-news-bot"
           git config user.email "actions@users.noreply.github.com"
