@@ -15,6 +15,10 @@ QUERIES = [
     ("파주 소식", "파주 부동산 OR 운정신도시", "30d"),
     ("파주 소식", "파주 산업단지 OR 파주 공장 OR 파주 개발", "30d"),
     ("파주 소식", "GTX-A 운정 OR 파주 분양 OR 파주 상가", "30d"),
+    ("LH 토지공고 (경기)", "LH 토지 공급 경기 OR 파주 운정 OR 고양 창릉 OR 양주 옥정", "90d"),
+    ("LH 토지공고 (경기)", "한국토지주택공사 용지 분양 공고 경기 OR 화성 동탄 OR 평택 고덕 OR 남양주 왕숙", "90d"),
+    ("LH 토지공고 (경기)", "LH 단독주택용지 OR 상업용지 OR 근린생활시설용지 OR 산업용지 경기", "90d"),
+    ("LH 토지공고 (경기)", "LH 택지 공급 입찰 추첨 파주 OR 김포 OR 시흥 OR 오산 OR 하남 OR 용인", "90d"),
     ("시장·거래 동향", "부동산 매매 거래량 OR 아파트 실거래가", "14d"),
     ("시장·거래 동향", "상가 임대 OR 오피스텔 수익률 OR 지식산업센터", "14d"),
     ("시장·거래 동향", "수도권 물류센터 OR 공장 창고 매매 임대", "14d"),
@@ -23,23 +27,38 @@ QUERIES = [
     ("정책·금융", "부동산 취득세 OR 양도세 OR 재건축 규제", "14d"),
 ]
 
-VALID_CATEGORIES = {"파주 소식", "시장·거래 동향", "정책·금융"}
+VALID_CATEGORIES = {"파주 소식", "LH 토지공고 (경기)", "시장·거래 동향", "정책·금융"}
 
 BLOCK_KEYWORDS = (
     "성폭행", "성추행", "살인", "마약", "폭행", "음주운전", "사망", "별세", "부고",
-    "화학산업", "연예", "드라마", "예능", "아이돌", "축구", "야구", "골프", "배구",
-    "농구", "운세", "오늘의 날씨", "주식 추천", "코인", "가상자산", "파주페이",
+    "불륜", "이혼", "열애", "홍서범", "화학산업", "연예", "드라마", "예능", "아이돌",
+    "축구", "야구", "골프", "배구", "농구", "운세", "오늘의 날씨", "주식 추천",
+    "코인", "가상자산", "파주페이",
 )
 
 REALTY_KEYWORDS = (
     "부동산", "파주", "운정", "분양", "아파트", "상가", "오피스텔", "공장", "창고",
-    "산업단지", "산단", "물류", "토지", "택지", "전세", "월세", "매매", "임대",
+    "산업단지", "산단", "물류", "토지", "용지", "택지", "전세", "월세", "매매", "임대",
     "실거래", "집값", "재건축", "재개발", "국토부", "국토교통부", "LH", "청약",
     "대출", "주담대", "DSR", "금리", "취득세", "양도세", "종부세", "GTX", "철도",
-    "지식산업센터", "건물", "빌딩", "건축", "주택", "공급", "입주", "상권",
+    "지식산업센터", "건물", "빌딩", "건축", "주택", "공급", "입주", "상권", "입찰", "추첨",
 )
 
-SOURCE_SUFFIX_RE = re.compile(r"\s*[-–—|]\s*[^-–—|]{2,40}$")
+GYEONGGI_KEYWORDS = (
+    "경기", "파주", "운정", "고양", "창릉", "삼송", "지축", "덕은", "양주", "옥정", "회천",
+    "의정부", "남양주", "왕숙", "다산", "별내", "구리", "하남", "교산", "미사", "감일", "위례",
+    "성남", "판교", "분당", "복정", "용인", "수원", "당수", "화성", "동탄", "봉담", "비봉",
+    "평택", "고덕", "오산", "세교", "안성", "이천", "여주", "안산", "장상", "신길", "시흥",
+    "장현", "은계", "거모", "부천", "대장", "광명", "김포", "한강", "군포", "의왕", "안양",
+    "과천", "포천", "동두천", "가평", "양평", "연천", "경기북부", "경기남부",
+)
+
+LH_KEYWORDS = ("LH", "한국토지주택공사", "토지주택공사", "청약플러스")
+LAND_NOTICE_KEYWORDS = (
+    "토지", "용지", "택지", "필지", "공급", "분양", "공고", "입찰", "추첨", "매각",
+    "산단", "산업단지", "단독주택용지", "상업용지", "근린생활", "점포겸용", "자족시설",
+)
+
 COLUMN_PREFIX_RE = re.compile(r"^\[[^\]]{2,24}\]\s*")
 
 
@@ -49,6 +68,7 @@ def clean_title(raw_title: str, source: str) -> str:
         esc = re.escape(source.strip())
         title = re.sub(rf"\s*[-–—|]\s*{esc}\s*$", "", title, flags=re.IGNORECASE).strip()
     title = re.sub(r"\s*[-–—|]\s*(?:www\.)?[a-z0-9.-]+\.[a-z]{2,}\s*$", "", title, flags=re.IGNORECASE).strip()
+    title = re.sub(r"\s*[|·\-–—]+\s*$", "", title).strip()
     return title
 
 
@@ -64,9 +84,16 @@ def is_relevant(title: str, category: str) -> bool:
     low = title.lower()
     if any(b in low for b in BLOCK_KEYWORDS):
         return False
-    if category == "파주 소식" and not any(k in title for k in ("파주", "운정", "문산", "금촌", "교하", "탄현", "광탄", "조리", "법원", "월롱", "GTX")):
-        return False
-    return any(k in title for k in REALTY_KEYWORDS)
+    if category == "파주 소식":
+        if not any(k in title for k in ("파주", "운정", "문산", "금촌", "교하", "탄현", "광탄", "조리", "법원", "월롱", "GTX")):
+            return False
+    elif category == "LH 토지공고 (경기)":
+        has_lh = any(k.lower() in low for k in LH_KEYWORDS)
+        has_gg = any(k in title for k in GYEONGGI_KEYWORDS)
+        has_land = any(k in title for k in LAND_NOTICE_KEYWORDS)
+        if not (has_lh and has_gg and has_land):
+            return False
+    return any(k.lower() in low for k in REALTY_KEYWORDS)
 
 
 def collect(query_item):
@@ -74,7 +101,7 @@ def collect(query_item):
     url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
         {"q": f"{term} when:{window}", "hl": "ko", "gl": "KR", "ceid": "KR:ko"}
     )
-    req = urllib.request.Request(url, headers={"User-Agent": "HitopNewsReader/2.0"})
+    req = urllib.request.Request(url, headers={"User-Agent": "HitopNewsReader/2.1"})
     with urllib.request.urlopen(req, timeout=25) as f:
         root = ET.fromstring(f.read(3000000))
     out = []
@@ -91,7 +118,7 @@ def collect(query_item):
             date = email.utils.parsedate_to_datetime(item.findtext("pubDate", "")).isoformat()
         except (ValueError, TypeError):
             date = ""
-        key = hashlib.sha256((title.casefold() + "|" + source.casefold()).encode()).hexdigest()[:24]
+        key = hashlib.sha256((cat + "|" + title.casefold() + "|" + source.casefold()).encode()).hexdigest()[:24]
         out.append(
             dict(
                 id=key,
@@ -100,7 +127,7 @@ def collect(query_item):
                 source=source or "언론사",
                 date=date,
                 category=cat,
-                score=5 if cat == "파주 소식" else 4,
+                score=5 if cat in ("파주 소식", "LH 토지공고 (경기)") else 4,
             )
         )
     return out
@@ -108,7 +135,6 @@ def collect(query_item):
 
 def main():
     old = json.loads(P.read_text(encoding="utf-8")) if P.exists() else {"items": []}
-    # Keep only valid, clean existing items that belong to the new categories
     items = {}
     for entry in old.get("items", []):
         cat = entry.get("category", "")
@@ -135,17 +161,16 @@ def main():
     if not count:
         raise SystemExit("All feeds failed; previous data retained")
 
-    # Sort newest first and deduplicate near-identical headlines
     sorted_items = sorted(items.values(), key=lambda i: i.get("date", ""), reverse=True)
     deduped = []
     seen_fp = set()
     for entry in sorted_items:
-        fp = fingerprint(entry["title"])
-        if fp and fp in seen_fp:
+        fp = entry["category"] + "|" + fingerprint(entry["title"])
+        if fp in seen_fp:
             continue
         seen_fp.add(fp)
         deduped.append(entry)
-        if len(deduped) >= 180:
+        if len(deduped) >= 220:
             break
 
     now = dt.datetime.now(dt.timezone.utc).isoformat()
