@@ -27,10 +27,16 @@ QUERIES = [
     ("시장·거래 동향", "수도권 물류센터 OR 공장 창고 매매 임대", "14d"),
     ("정책·금융", "국토교통부 부동산 정책 OR 주택공급 대책", "14d"),
     ("정책·금융", "주택담보대출 OR DSR 규제 OR 부동산 금융", "14d"),
-    ("정책·금융", "부동산 취득세 OR 양도세 OR 재건축 규제", "14d"),
+    ("정책·금융", "재건축 규제 OR 재개발 정책 OR 정비사업", "14d"),
+    ("세금", "부동산 취득세 OR 양도소득세 OR 양도세 중과 OR 비과세", "30d"),
+    ("세금", "종합부동산세 OR 종부세 OR 재산세 OR 보유세 개편", "30d"),
+    ("세금", "부동산 증여세 OR 상속세 OR 상가 부가가치세 OR 절세", "30d"),
+    ("법률", "부동산 판례 OR 대법원 임대차 OR 전세보증금 반환", "30d"),
+    ("법률", "주택임대차보호법 OR 상가임대차보호법 OR 권리금 분쟁 OR 명도소송", "30d"),
+    ("법률", "공인중개사법 OR 부동산 계약 분쟁 OR 전세사기 판결 OR 등기", "30d"),
 ]
 
-VALID_CATEGORIES = {"파주 소식", "LH 토지공고 (경기)", "시장·거래 동향", "정책·금융"}
+VALID_CATEGORIES = {"파주 소식", "LH 토지공고 (경기)", "시장·거래 동향", "정책·금융", "세금", "법률"}
 
 BLOCK_KEYWORDS = (
     "성폭행", "성추행", "살인", "마약", "폭행", "음주운전", "사망", "별세", "부고",
@@ -43,8 +49,23 @@ REALTY_KEYWORDS = (
     "부동산", "파주", "운정", "분양", "아파트", "상가", "오피스텔", "공장", "창고",
     "산업단지", "산단", "물류", "토지", "용지", "택지", "전세", "월세", "매매", "임대",
     "실거래", "집값", "재건축", "재개발", "국토부", "국토교통부", "LH", "청약",
-    "대출", "주담대", "DSR", "금리", "취득세", "양도세", "종부세", "GTX", "철도",
-    "지식산업센터", "건물", "빌딩", "건축", "주택", "공급", "입주", "상권", "입찰", "추첨",
+    "대출", "주담대", "DSR", "금리", "취득세", "양도세", "양도소득세", "종부세", "종합부동산세",
+    "재산세", "보유세", "증여세", "상속세", "부가가치세", "부가세", "절세", "비과세", "세제",
+    "GTX", "철도", "지식산업센터", "건물", "빌딩", "건축", "주택", "공급", "입주", "상권",
+    "입찰", "추첨", "임대차", "권리금", "명도", "공인중개사", "보증금", "등기", "경매", "전세사기",
+)
+
+TAX_KEYWORDS = (
+    "세금", "취득세", "양도세", "양도소득세", "종부세", "종합부동산세", "재산세", "보유세",
+    "증여세", "상속세", "부가가치세", "부가세", "절세", "비과세", "중과", "과세", "세제",
+    "공시가격", "공시지가", "국세청", "세법", "세무", "감면",
+)
+
+LAW_KEYWORDS = (
+    "판례", "대법원", "법원", "판결", "소송", "명도", "권리금", "임대차보호법", "임대차",
+    "공인중개사법", "중개사법", "계약해제", "계약금", "위약금", "분쟁", "전세사기",
+    "경매", "유치권", "등기", "신탁", "가압류", "근저당", "법률", "법령", "개정안",
+    "특약", "원상복구", "갱신청구권", "보증금", "배상", "고소", "대항력", "우선변제",
 )
 
 GYEONGGI_KEYWORDS = (
@@ -95,6 +116,12 @@ def is_relevant(title: str, category: str) -> bool:
         has_gg = any(k in title for k in GYEONGGI_KEYWORDS)
         has_land = any(k in title for k in LAND_NOTICE_KEYWORDS)
         if not (has_lh and has_gg and has_land):
+            return False
+    elif category == "세금":
+        if not any(k in title for k in TAX_KEYWORDS):
+            return False
+    elif category == "법률":
+        if not any(k in title for k in LAW_KEYWORDS):
             return False
     return any(k.lower() in low for k in REALTY_KEYWORDS)
 
@@ -263,13 +290,19 @@ def main():
     sorted_items = sorted(items.values(), key=lambda i: i.get("date", ""), reverse=True)
     deduped = []
     seen_fp = set()
+    cat_counts = {}
+    max_per_cat = 60
     for entry in sorted_items:
-        fp = entry["category"] + "|" + fingerprint(entry["title"])
+        cat = entry["category"]
+        if cat_counts.get(cat, 0) >= max_per_cat:
+            continue
+        fp = cat + "|" + fingerprint(entry["title"])
         if fp in seen_fp:
             continue
         seen_fp.add(fp)
         deduped.append(entry)
-        if len(deduped) >= 240:
+        cat_counts[cat] = cat_counts.get(cat, 0) + 1
+        if len(deduped) >= 360:
             break
 
     now = dt.datetime.now(dt.timezone.utc).isoformat()
