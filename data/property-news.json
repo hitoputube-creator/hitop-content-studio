@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T03:13:37.345123+00:00",
+  "updated": "2026-12-06T03:17:25.933640+00:00",
   "lhOfficial": false,
   "errors": [
     "LH 공식 API: HTTPError"
@@ -753,6 +753,15 @@
       "score": 4
     },
     {
+      "id": "58f98b3a35e3d90585ffdbdb",
+      "title": "공공에 집 팔면 양도세 최대 2억원 감면…정부, ‘공공매입임대’ 본격 가동",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1McmVFVHZiSHo4QUd3eVVuTXhfLWtMV3pnSVYxaTA2YTl3aTB4alloRXAxUlRhay1CdEFxN3hkRHIydFJRNm4wSTdSQnZ0MjNtMlI2bHIyTkRSYUxfYlc2YTRXS1ZReXdiT2xoX21TUdIBc0FVX3lxTE1pOFJ1RkhWQlEzWWlYVmlyTGtxV3ZobGRVMldPbVpvT3lHSDRWbGZPeUpzSWUxNmpHeDdyTE11ckVCdlZyQm53ZHE4dV9QUzBqNnpXS1dxdlBPVGd4bUNKZkdZcXlyakJHbGo0Qm1PbExoSk0?oc=5",
+      "source": "시사저널",
+      "date": "2026-12-02T02:27:50+00:00",
+      "category": "세금",
+      "score": 4
+    },
+    {
       "id": "35816ef8941d44e6172ad3f1",
       "title": "과천지식정보타운 ‘과천펜타원’, 연면적 6만평 규모 복합단지 공급",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5iQnNOa3VJUnA3NGJlZWY0NnRBSVFVWWlpSWNFYVlYZmFkckZOU0lVaTN5UGFUTTFaUXo3VnlzZDRoaW9HQlBVbFltUlV6ZmdtbGt2RW1sQkI3S3JOMHJoOEN2VDI?oc=5",
@@ -949,6 +958,15 @@
       "date": "2026-12-01T02:21:15+00:00",
       "category": "파주 소식",
       "score": 5
+    },
+    {
+      "id": "6c8a7a3d2700c969b506b9a2",
+      "title": "23년 만에 첫 삽 뜬 한남3구역…재건축·재개발 투자 셈법은",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9UMExvVEhDYVRIMGlYbFpLYUpYRUdPYm9pVXFySVBpcXYyQ0hrWUF1TG5vVGhhRnFhSWktQ0tlOFp6YjdrZ0ZjV3FsUHVTWWFvcWRzam0zd1c5UQ?oc=5",
+      "source": "한국경제",
+      "date": "2026-12-01T01:39:02+00:00",
+      "category": "정책·금융",
+      "score": 4
     },
     {
       "id": "11a0b61b87fc4d8df1397e5d",
@@ -1419,12 +1437,12 @@
       "score": 4
     },
     {
-      "id": "2ff79ed2c3b4318176d3f967",
-      "title": "국힘, 국토부 상대 '10·15 대책' 취소소송 패소(종합)",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBUR3pNTlNPQ3ZWQWpBV2U0VkdnSXRQbFRiSDd5cjFGZFJFUlZhRFRHcjQyRnZwaUtvNnB4UlFFUDF3b3FseWVSbEJfWVNQMEE0aWE5eThlcFk3c3ZLOWpSUHBHUms?oc=5",
-      "source": "뉴스1",
-      "date": "2026-11-27T09:47:10+00:00",
-      "category": "정책·금융",
+      "id": "c81b1fc1bbdad42fa196e8dc",
+      "title": "“집값보다 높은 전세금에 주택 55채 매입”…전세사기 의심 88건 덜미",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE0zaHNTbnh3bUVJQ3YyWXFYZm1ieW1zZDVDR3NzQUdFSjVnWlBYNC1GRHktZy1vLU1mME9NTGp2MlJfd2VkODdfUmt6cy1lVF9HTG9odg?oc=5",
+      "source": "매일경제",
+      "date": "2026-11-27T01:35:27+00:00",
+      "category": "법률",
       "score": 4
     },
     {
@@ -1815,6 +1833,15 @@
       "score": 4
     },
     {
+      "id": "c9dd530c36fb0fc98b63921c",
+      "title": "손배찬 파주시장, 지하철 3호선 파주 연장 국가철도망 반영 촉구",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sYXRlazE1TXdnMmlPbkg2M2lsQUZ0b1JoVEJzakJzWC1ZRUxPcUlWT1QzVFBlV3UySVhXNzBTeUJ2UWVGTzg3Yks3UDVaTzRONjFPSjdCUFBFd2tzTFk2TFFyYzU?oc=5",
+      "source": "서울경제TV",
+      "date": "2026-11-19T08:00:00+00:00",
+      "category": "파주 소식",
+      "score": 5
+    },
+    {
       "id": "15ae168c08a4d2a1bd452f94",
       "title": "파주시 단독 중진료권 지정해야…파주시와 시의회 공동건의문 채택",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uWE9IQTBuVXdLNmNTRmtDbEhlTU5DQ3M1QlF1Q21SX1dFTndSRGJQS1Q0THIwTkxZOFZCMEQ5bHN2RWNRM3hoVzg0NVpVQll1Q1FQbkhnbTRlOWc?oc=5",
@@ -2044,6 +2071,15 @@
       "title": "중개사 없는 갱신 전자계약, 전세사기 예방 역행 논란",
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAteGdJc1BwUlNsYnM0aDJJOHM4NXhMQXJad29GaXJyM2FMck1kaUJEUWdRem44UjU0NWpSRW9hNHZMNTBFVm9qSWxXWkdOZ1BPZElfNFlESFBXQmQ4ZGJjdkZlWmhuMlJpM2V6VWlYaw?oc=5",
       "source": "진일보 | 전남일보",
+      "date": "2026-11-13T08:00:00+00:00",
+      "category": "법률",
+      "score": 4
+    },
+    {
+      "id": "8b642e507613803f468cc15b",
+      "title": "건물인도소송 이후에도 끝나지 않는 분쟁, 강제집행까지 고려해야 한다",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBKUVdxZ0I5TmRuZ3Y3RVJ6MzRFNEgyZ3dCWEk3UFRQa1FxWlV2OEJ3bTNVZVU2Qy1iLVpOOWMtYzVQMjZVaWxISm9jbERaaU5zYTdMNFFvQ0d3Y21ZMFB5YjNn?oc=5",
+      "source": "livesnews.com",
       "date": "2026-11-13T08:00:00+00:00",
       "category": "법률",
       "score": 4
@@ -2292,20 +2328,11 @@
       "score": 4
     },
     {
-      "id": "5cc6e92702d41d83a8cb4053",
-      "title": "‘여의도 2.4배’ 파주 평화경제특구, 접경지역 전략산업 지도 확 바꾼다",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53SmltSGI0NHotODE0RGptRjNxTkpOSWE0YUtXQ0szcmQ5QnZRQWJTR3hXSWhkQmFWclk2WjFoZm1KRGxDWWpKRFpGUlpsaGRWWGN5T1poSGdVTUdPTmtoWjJoVWx0SHFnQ2c?oc=5",
-      "source": "서울Pn",
-      "date": "2026-11-09T08:00:00+00:00",
-      "category": "파주 소식",
-      "score": 5
-    },
-    {
-      "id": "18c90a86173b2d9c954ca866",
-      "title": "민주당, 종부세 1주택 공제 14억 통일 요구 \"총선 달려있다\"",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ3Z2OVFpUVBBMk5yemhybDZIUFdfQWZaRFhDT3lySjBkRjU0WkYxalJPcnlXNzdYWmRQdDRUeXdTcnlISlVJTVItUjQwai0wZ3R4NUpMcnRmRHliRmZ4QTM3Nkw1cHhpeFhlVGc5ZVRQa1lEUEFRWGljUHNDSHRRNGxfd1ctZw?oc=5",
-      "source": "조선일보",
-      "date": "2026-11-09T08:00:00+00:00",
+      "id": "62dd754bdf4b69f1952a8799",
+      "title": "與 요구에 흔들리는 세제개편…비거주 1주택 종부세 차등 논란 재점화",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE03UzI1LUVMa0J6YVJBaXNpNGpGdzRIM3FfTXNrSWpIbFBzYWVRb0xfOGtvY0puY2piT3MwSmtZT25jYW1ybXRwLWN3bDhveWRXZ3lsSg?oc=5",
+      "source": "뉴스1",
+      "date": "2026-11-10T08:00:00+00:00",
       "category": "세금",
       "score": 4
     },
@@ -2335,15 +2362,6 @@
       "date": "2026-11-08T08:00:00+00:00",
       "category": "LH 토지공고 (경기)",
       "score": 5
-    },
-    {
-      "id": "9a9c892e9b3cb874adfb7399",
-      "title": "상속세·증여세 절세 방법 알려준다... 성동구 ‘세무설명회’ 첫 개최",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54ODRQWDFlczRzeVNKZzd5NFVZb0cyTFVFNXJLcHY0X0liOTBqUG93RjN1OEZETTF4WUJndFVmSHFsMVd2ZTEwamdzbjZOdm9vT0hEcE9R?oc=5",
-      "source": "헤럴드경제",
-      "date": "2026-11-08T08:00:00+00:00",
-      "category": "세금",
-      "score": 4
     },
     {
       "id": "d489181b29f21d16e05b2d16",
@@ -2380,6 +2398,15 @@
       "date": "2026-11-06T08:00:00+00:00",
       "category": "법률",
       "score": 4
+    },
+    {
+      "id": "0787c4f9f82647c801163567",
+      "title": "양주 백석·광적 신규 택지개발 요청…LH에 16개 현안 건의",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE10ek9DVHRoN2lhWVY5LUhRVF9venVTUXRwc25xLWN0Z3U5U0RFWkVqeFRKc2FFUWdmMWdCSjdEV2tZSDlDaVdMb0p3dE5GQk1LbUEta19jeHRJdngzMlQ2Y3JTcEVreExUa2lKZWYyUlE?oc=5",
+      "source": "인천일보",
+      "date": "2026-11-02T08:00:00+00:00",
+      "category": "LH 토지공고 (경기)",
+      "score": 5
     },
     {
       "id": "452dbfc93c889161198354e7",
