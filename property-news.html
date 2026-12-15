@@ -1,16 +1,728 @@
-<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>하이탑 | 부동산 소재 정보센터</title><style>
-*{box-sizing:border-box}body{margin:0;background:#eef2f7;color:#142b45;font:15px/1.6 system-ui,sans-serif}main{max-width:1200px;margin:auto;padding:24px}main>header{background:linear-gradient(120deg,#0b2449,#225e93);color:white;border-radius:18px;padding:30px}main>header a{color:#dbeafe}h1{font-size:30px;margin:8px 0}p{margin:8px 0}small{color:#60748c}main>header small{color:#dbeafe}.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}.metric,article,.tools{background:white;border:1px solid #dce5ef;border-radius:14px;padding:18px}.metric b{display:block;font-size:28px}.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center}input,select,button,a.action{font:inherit;border:1px solid #cbd5e1;border-radius:8px;padding:8px 12px;background:white;color:#173b63}input{flex:1;min-width:180px}button,a.action{cursor:pointer;text-decoration:none}button:hover,a.action:hover{background:#e9f1fc}.primary{background:#194f87;color:white;border:0}.list{display:grid;gap:12px;margin-top:16px}article h2{font-size:19px;margin:8px 0}article a{color:#173b63}article .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.tag{display:inline-block;background:#e8f1fc;padding:3px 9px;border-radius:6px;font-size:12px}.stars{color:#a16b09;font-weight:700}.notice{margin-top:15px;color:#76551c}footer{padding:22px 0;color:#60748c}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #70a7e8}@media(max-width:600px){main{padding:12px}main>header{padding:20px}h1{font-size:24px}.metrics{gap:6px}.metric{padding:10px}.metric b{font-size:22px}}</style><script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script><link rel="stylesheet" href="hitop-bar.css?v=20261212-hh1">
-</head><body><header class="hh-bar" id="commonHeader">
-  <a class="hh-brand" href="./?office=hitop&tab=request"><span class="hh-mark" aria-hidden="true"></span><span class="hh-text"><span class="hh-name">부동산 소재 정보센터</span><span class="hh-sub">하이탑 컨텐츠 제작실</span></span></a>
-  <nav class="hh-actions" aria-label="주요 페이지"><a href="./?office=hitop&tab=request">컨텐츠 제작실</a><a href="https://hitoputube-creator.github.io/hitop-ai-workcenter/index.html">업무센터</a></nav>
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#123F3C">
+<title>하이탑 | 부동산 소재 정보센터</title>
+<link rel="icon" href="https://hitoputube-creator.github.io/haitop-realty-system/assets/images/hitop-logo.png?v=20261201" type="image/png">
+<link rel="stylesheet" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
+<link rel="stylesheet" href="hitop-bar.css?v=20261212-hh1">
+<style>
+:root{
+  --teal:#123F3C;
+  --teal-dark:#0C2D2B;
+  --teal-soft:#EBF3F2;
+  --navy-deep:#081840;
+  --navy:#0A1F5C;
+  --navy-soft:#EEF2FA;
+  --gold:#C9A84C;
+  --gold-deep:#9B7B22;
+  --gold-tint:#FBF5E6;
+  --bg:#EEF1F7;
+  --surface:#FFFFFF;
+  --surface-2:#F6F8FC;
+  --line:#E2E6F0;
+  --line-strong:#CBD2E1;
+  --ink:#141E3C;
+  --ink-2:#334155;
+  --mist:#64748B;
+  --mist-2:#94A3B8;
+  --ok:#059669;
+  --ok-bg:#ECFDF5;
+  --ok-line:#A7F3D0;
+  --warn:#B45309;
+  --warn-bg:#FFFBEB;
+  --warn-line:#FDE68A;
+  --info:#1D4ED8;
+  --info-bg:#EFF6FF;
+  --info-line:#BFDBFE;
+  --r-s:8px;
+  --r-m:12px;
+  --r-l:16px;
+  --shadow-sm:0 1px 2px rgba(8,24,64,.04);
+  --shadow:0 2px 6px rgba(8,24,64,.05),0 10px 24px rgba(8,24,64,.04);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+html,body{
+  min-height:100%;margin:0;
+  background:var(--bg);color:var(--ink);
+  font-family:Pretendard,"Pretendard Variable","Noto Sans KR","Malgun Gothic",-apple-system,BlinkMacSystemFont,sans-serif;
+  font-size:14px;line-height:1.55;letter-spacing:-.01em;
+  -webkit-font-smoothing:antialiased;
+}
+button,input,select{font:inherit;color:inherit}
+a{color:inherit;text-decoration:none}
+
+main.shell{
+  max-width:1240px;margin:0 auto;
+  padding:18px 18px calc(48px + env(safe-area-inset-bottom,0px));
+  display:flex;flex-direction:column;gap:14px;
+}
+
+/* ── Hero Card ── */
+.hero{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--r-l);
+  padding:20px 22px;
+  box-shadow:var(--shadow-sm);
+  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
+  position:relative;overflow:hidden;
+}
+.hero::before{
+  content:"";position:absolute;left:0;top:0;bottom:0;width:4px;
+  background:linear-gradient(180deg,var(--teal),var(--gold));
+}
+.hero-left{display:flex;flex-direction:column;gap:4px;min-width:0;padding-left:6px}
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:6px;width:fit-content;
+  font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  color:var(--teal);background:var(--teal-soft);
+  padding:3px 9px;border-radius:999px;
+}
+.hero h1{
+  margin:2px 0 0;font-size:22px;font-weight:800;letter-spacing:-.025em;
+  color:var(--ink);line-height:1.25;
+}
+.hero p{margin:0;font-size:13px;color:var(--mist);line-height:1.5}
+.hero-right{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+
+/* ── Buttons ── */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;
+  height:36px;padding:0 13px;border-radius:10px;
+  border:1px solid var(--line-strong);background:var(--surface);
+  color:var(--ink-2);font-size:13px;font-weight:600;line-height:1;
+  cursor:pointer;white-space:nowrap;transition:background .14s,border-color .14s,color .14s,box-shadow .14s;
+}
+.btn:hover{background:var(--surface-2);border-color:#94A3B8;color:var(--ink)}
+.btn:active{transform:translateY(0.5px)}
+.btn-primary{
+  background:var(--teal);border-color:var(--teal);color:#fff;
+  box-shadow:0 2px 6px rgba(18,63,60,.18);
+}
+.btn-primary:hover{background:var(--teal-dark);border-color:var(--teal-dark);color:#fff}
+.btn-sm{height:30px;padding:0 10px;border-radius:8px;font-size:12px;font-weight:600}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{
+  outline:2px solid var(--teal);outline-offset:2px;
+}
+
+/* ── KPI Metrics ── */
+.metrics{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;
+}
+.metric{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);
+  padding:16px 18px;box-shadow:var(--shadow-sm);
+  display:flex;align-items:center;justify-content:space-between;gap:12px;
+  cursor:pointer;text-align:left;transition:border-color .15s,box-shadow .15s,transform .15s;
+}
+.metric:hover{border-color:var(--line-strong);box-shadow:var(--shadow);transform:translateY(-1px)}
+.metric-meta{display:flex;flex-direction:column;gap:4px}
+.metric small{font-size:12px;font-weight:600;color:var(--mist)}
+.metric b{
+  font-size:26px;font-weight:800;letter-spacing:-.02em;color:var(--ink);
+  line-height:1.1;font-variant-numeric:tabular-nums;
+}
+.metric-icon{
+  width:40px;height:40px;border-radius:12px;flex:none;
+  display:grid;place-items:center;font-size:18px;
+}
+.metric.m-total .metric-icon{background:var(--navy-soft);color:var(--navy)}
+.metric.m-rec .metric-icon{background:var(--gold-tint);color:var(--gold-deep)}
+.metric.m-saved .metric-icon{background:var(--teal-soft);color:var(--teal)}
+
+/* ── Filter Toolbar ── */
+.toolbar{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);
+  padding:14px 16px;box-shadow:var(--shadow-sm);
+  display:flex;flex-direction:column;gap:12px;
+}
+.toolbar-top{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.search-wrap{position:relative;flex:1 1 240px;min-width:200px}
+.search-icon{
+  position:absolute;left:12px;top:50%;transform:translateY(-50%);
+  color:var(--mist-2);font-size:14px;pointer-events:none;
+}
+.search-input{
+  width:100%;height:38px;padding:0 12px 0 36px;
+  border:1px solid var(--line-strong);border-radius:10px;
+  background:var(--surface-2);color:var(--ink);font-size:13.5px;
+  transition:background .15s,border-color .15s,box-shadow .15s;
+}
+.search-input::placeholder{color:var(--mist-2)}
+.search-input:focus{
+  background:var(--surface);border-color:var(--teal);
+  box-shadow:0 0 0 3px rgba(18,63,60,.1);outline:none;
+}
+.filter-rows{display:flex;flex-direction:column;gap:8px}
+.filter-row{display:flex;align-items:center;gap:10px;min-width:0}
+.filter-label{
+  flex:none;width:44px;font-size:12px;font-weight:700;color:var(--mist);
+}
+.chip-group{
+  display:flex;align-items:center;gap:6px;flex-wrap:wrap;min-width:0;flex:1;
+}
+.chip{
+  display:inline-flex;align-items:center;gap:5px;
+  height:30px;padding:0 11px;border-radius:999px;
+  border:1px solid var(--line);background:var(--surface);
+  color:var(--ink-2);font-size:12.5px;font-weight:600;
+  cursor:pointer;white-space:nowrap;transition:all .14s;
+}
+.chip:hover{background:var(--surface-2);border-color:var(--line-strong);color:var(--ink)}
+.chip.active{
+  background:var(--navy-deep);border-color:var(--navy-deep);color:#fff;
+}
+.chip .cnt{
+  font-size:11px;font-weight:700;opacity:.75;font-variant-numeric:tabular-nums;
+}
+.chip.active .cnt{opacity:.9;color:#FDE68A}
+
+/* ── Notice Bar ── */
+.status-bar{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  padding:0 2px;
+}
+.notice{
+  margin:0;font-size:12.5px;color:var(--mist);font-weight:500;
+  display:flex;align-items:center;gap:6px;flex-wrap:wrap;
+}
+.notice.has-warn{
+  background:var(--warn-bg);border:1px solid var(--warn-line);color:var(--warn);
+  padding:7px 12px;border-radius:10px;font-weight:600;
+}
+.result-count{
+  font-size:12.5px;font-weight:700;color:var(--ink-2);
+  font-variant-numeric:tabular-nums;
+}
+
+/* ── Article List ── */
+.list{display:grid;gap:12px}
+article.news-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r-l);
+  padding:18px 20px;box-shadow:var(--shadow-sm);
+  display:flex;flex-direction:column;gap:10px;
+  transition:border-color .15s,box-shadow .15s;
+}
+article.news-card:hover{
+  border-color:var(--line-strong);
+  box-shadow:var(--shadow);
+}
+.card-head{
+  display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;
+}
+.card-badges{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.tag{
+  display:inline-flex;align-items:center;height:24px;padding:0 9px;border-radius:7px;
+  font-size:11.5px;font-weight:700;letter-spacing:-.01em;
+  background:var(--navy-soft);color:var(--navy);
+}
+.tag.cat-paju{background:var(--teal-soft);color:var(--teal)}
+.tag.cat-lh{background:var(--gold-tint);color:var(--gold-deep)}
+.tag.cat-market{background:#EFF6FF;color:#1D4ED8}
+.tag.cat-policy{background:#EEF2FF;color:#4338CA}
+.tag.cat-tax{background:#ECFDF5;color:#047857}
+.tag.cat-law{background:#F3E8FF;color:#6D28D9}
+
+.stars{
+  font-size:12.5px;color:#C28C14;letter-spacing:.03em;font-weight:700;
+  display:inline-flex;align-items:center;gap:4px;
+}
+.rec-pill{
+  font-size:11px;font-weight:700;color:var(--gold-deep);
+  background:var(--gold-tint);border:1px solid #F3E0A4;
+  padding:1px 7px;border-radius:999px;
+}
+.state-pill{
+  display:inline-flex;align-items:center;height:24px;padding:0 9px;border-radius:999px;
+  font-size:11.5px;font-weight:700;background:var(--surface-2);color:var(--mist);
+  border:1px solid var(--line);
+}
+.state-pill[data-state="보관"]{background:var(--gold-tint);color:var(--gold-deep);border-color:#F3E0A4}
+.state-pill[data-state="제작 예정"]{background:var(--info-bg);color:var(--info);border-color:var(--info-line)}
+.state-pill[data-state="제작 중"]{background:#FFF7ED;color:#C2410C;border-color:#FED7AA}
+.state-pill[data-state="발행 완료"]{background:var(--ok-bg);color:var(--ok);border-color:var(--ok-line)}
+
+article.news-card h2{
+  margin:0;font-size:16.5px;font-weight:700;line-height:1.42;
+  letter-spacing:-.02em;color:var(--ink);word-break:keep-all;
+}
+article.news-card h2 a:hover{color:var(--teal);text-decoration:underline;text-underline-offset:3px}
+.card-meta{
+  display:flex;align-items:center;gap:6px;flex-wrap:wrap;
+  font-size:12.5px;color:var(--mist);font-variant-numeric:tabular-nums;
+}
+.card-meta .source{font-weight:600;color:var(--ink-2)}
+.card-actions{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;
+  padding-top:10px;margin-top:2px;border-top:1px solid var(--line);
+}
+.action-group{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.state-btn{
+  height:30px;padding:0 10px;border-radius:8px;
+  border:1px solid var(--line);background:var(--surface-2);
+  color:var(--ink-2);font-size:12px;font-weight:600;cursor:pointer;
+  transition:all .14s;
+}
+.state-btn:hover{background:#E8EDF5;border-color:var(--line-strong);color:var(--ink)}
+.state-btn.is-active{
+  background:var(--navy-deep);border-color:var(--navy-deep);color:#fff;
+}
+.state-btn.reset-btn{background:transparent;color:var(--mist);border-style:dashed}
+.state-btn.reset-btn:hover{color:var(--ink);background:var(--surface-2)}
+
+.empty-card{
+  background:var(--surface);border:1px dashed var(--line-strong);border-radius:var(--r-l);
+  padding:42px 20px;text-align:center;color:var(--mist);font-size:14px;font-weight:500;
+}
+
+/* ── Footer ── */
+footer{
+  margin-top:6px;padding:16px 18px;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r-m);
+  font-size:12px;color:var(--mist);line-height:1.65;
+  display:flex;flex-direction:column;gap:4px;
+}
+.sync-note{font-weight:600;color:var(--teal)}
+
+/* ── Toast ── */
+.toast{
+  position:fixed;left:50%;bottom:24px;transform:translateX(-50%) translateY(16px);
+  background:var(--navy-deep);color:#fff;padding:10px 18px;border-radius:999px;
+  font-size:13px;font-weight:600;box-shadow:0 8px 24px rgba(8,24,64,.25);
+  opacity:0;pointer-events:none;transition:opacity .2s,transform .2s;z-index:2000;
+  white-space:nowrap;max-width:calc(100vw - 32px);overflow:hidden;text-overflow:ellipsis;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (max-width:720px){
+  main.shell{padding:12px 12px calc(36px + env(safe-area-inset-bottom,0px));gap:10px}
+  .hero{padding:16px 16px}
+  .hero h1{font-size:19px}
+  .metrics{gap:8px}
+  .metric{padding:12px 12px;flex-direction:column;align-items:flex-start;gap:6px}
+  .metric b{font-size:22px}
+  .metric-icon{display:none}
+  .toolbar{padding:12px}
+  .filter-row{align-items:flex-start;flex-direction:column;gap:6px}
+  .chip-group{flex-wrap:nowrap;overflow-x:auto;width:100%;padding-bottom:2px;scrollbar-width:none}
+  .chip-group::-webkit-scrollbar{display:none}
+  article.news-card{padding:15px 15px}
+  article.news-card h2{font-size:15.5px}
+  .card-actions{flex-direction:column;align-items:stretch}
+  .action-group{justify-content:flex-start}
+}
+</style>
+</head>
+<body>
+<header class="hh-bar" id="commonHeader">
+  <a class="hh-brand" href="./?office=hitop&tab=request">
+    <span class="hh-mark" aria-hidden="true"></span>
+    <span class="hh-text">
+      <span class="hh-name">부동산 소재 정보센터</span>
+      <span class="hh-sub">하이탑 컨텐츠 제작실</span>
+    </span>
+  </a>
+  <nav class="hh-actions" aria-label="주요 페이지">
+    <a href="./?office=hitop&tab=request">컨텐츠 제작실</a>
+    <a href="https://hitoputube-creator.github.io/hitop-ai-workcenter/index.html">업무센터</a>
+  </nav>
 </header>
-<main><header><small>HITOP · REAL ESTATE INTELLIGENCE</small><h1>국내 부동산 소재 정보센터</h1><p>파주·운정부터 국내 부동산 시장까지, 매일 새로운 소재를 한곳에서.</p><a href="./?office=hitop&tab=request">← 콘텐츠 제작실</a></header><section class="metrics"><div class="metric"><small>수집 자료</small><b id="total">—</b></div><div class="metric"><small>우선 추천</small><b id="recommended">—</b></div><div class="metric"><small>저장한 소재</small><b id="saved">—</b></div></section><div class="tools"><input id="query" type="search" placeholder="제목·출처 검색" aria-label="검색"><select id="category" aria-label="분류"><option value="">전체 카테고리</option></select><select id="status" aria-label="상태"><option value="">모든 상태</option><option>미제작</option><option>보관</option><option>제작 예정</option><option>제작 중</option><option>발행 완료</option></select><button id="reload">새로고침</button></div><p id="info" class="notice" role="status">수집 자료 확인 중</p><div class="list" id="list"></div><footer>추천 별점은 검색 분류에 따른 초기 우선순위이며 AI 분석 결과가 아닙니다. 기사 내용과 발표일은 원문에서 확인하세요. 로그인 시 제작 상태는 개인 계정에 저장됩니다. 비로그인 상태에서는 브라우저에만 저장됩니다.</footer></main><script>
-const $=id=>document.getElementById(id);let items=[],states={};let client=null,user=null;try{states=JSON.parse(localStorage.getItem('hitop-news-status-v1')||'{}')}catch{}
-function el(tag,value,cls){const e=document.createElement(tag);if(value)e.textContent=value;if(cls)e.className=cls;return e}
-function action(label,fn){const b=el('button',label);b.onclick=fn;return b}
-function link(label,url){const a=el('a',label,'action');a.href=url;a.target='_blank';a.rel='noopener noreferrer';return a}
-async function setState(id,state){if(client&&user){const {error}=await client.from('property_news_personal_state').upsert({user_id:user.id,news_id:id,status:state,updated_at:new Date().toISOString()});if(error){alert('서버 저장 실패: '+error.message);return}}states[id]=state;try{localStorage.setItem('hitop-news-status-v1',JSON.stringify(states))}catch{alert('브라우저 저장이 제한되어 있습니다.')}render()}
-function render(){const q=$('query').value.toLowerCase(),cat=$('category').value,st=$('status').value;$('total').textContent=items.length;$('recommended').textContent=items.filter(x=>x.score===5).length;$('saved').textContent=items.filter(x=>states[x.id]==='보관').length;const list=$('list');list.replaceChildren();const rows=items.filter(x=>(!cat||cat===x.category)&&(!st||st===(states[x.id]||'미제작'))&&(!q||(x.title+' '+x.source).toLowerCase().includes(q)));for(const x of rows){const a=el('article'),meta=el('div');meta.append(el('span',x.category,'tag'),document.createTextNode('  '),el('span','★'.repeat(x.score)+'☆'.repeat(5-x.score),'stars'));a.append(meta,el('h2',x.title),el('small',x.source+' · '+(x.date?new Date(x.date).toLocaleString('ko-KR'):'날짜 미확인')+' · '+(states[x.id]||'미제작')));const acts=el('div','','actions');if(/^https:\/\//.test(x.url))acts.append(link('원문 보기',x.url));acts.append(action('소재 복사',async()=>{try{await navigator.clipboard.writeText(x.title+'\n출처: '+x.source+'\n'+x.url);$('info').textContent='소재를 복사했습니다. 제작 의뢰에 붙여 넣으세요.'}catch{alert('복사 실패: 원문 링크를 이용하세요.')}}),action('보관',()=>setState(x.id,'보관')),action('제작 예정',()=>setState(x.id,'제작 예정')),action('제작 중',()=>setState(x.id,'제작 중')),action('발행 완료',()=>setState(x.id,'발행 완료')),action('초기화',()=>setState(x.id,'미제작')),action('제작 의뢰로 보내기',()=>{try{sessionStorage.setItem('hitop-news-handoff',x.title+'\n출처: '+x.source+'\n'+x.url);location.href='./?office=hitop&tab=request'}catch{alert('소재 복사 후 제작 의뢰에 붙여 넣으세요.')}}));a.append(acts);list.append(a)}if(!rows.length)list.append(el('article','표시할 자료가 없습니다.'))}
-async function load(){try{const r=await fetch('./data/property-news.json?t='+Date.now());if(!r.ok)throw Error('HTTP '+r.status);const d=await r.json();items=(d.items||[]).filter(x=>!String(x.category||'').startsWith('해외'));const current=$('category').value;$('category').replaceChildren(new Option('전체 카테고리',''));for(const cat of [...new Set(items.map(x=>x.category))])$('category').add(new Option(cat,cat));$('category').value=current;$('info').textContent='마지막 수집: '+new Date(d.updated).toLocaleString('ko-KR')+(d.errors?.length?' · 일부 수집 실패: '+d.errors.join(', '):'');render()}catch(e){$('info').textContent='아직 수집 자료를 불러오지 못했습니다. GitHub Actions 첫 실행 및 배포 상태를 확인하세요.';render()}}
-for(const id of ['query','category','status'])$(id).addEventListener(id==='query'?'input':'change',render);$('reload').onclick=load;async function start(){try{client=window.supabase.createClient('https://xaxbkdnrzsghsabkdvzj.supabase.co','sb_publishable_gqNFRMHb6yYKvqFnQurPKQ_7gGhURVd');const {data}=await client.auth.getUser();user=data.user;if(user){states={};const {data:rows,error}=await client.from('property_news_personal_state').select('news_id,status').eq('user_id',user.id);if(error)throw error;for(const r of rows)states[r.news_id]=r.status;document.querySelector('footer').append(' · 계정 저장 연결됨')}else{document.querySelector('footer').append(' · 계정 저장을 사용하려면 콘텐츠 제작실에서 로그인하세요.')}}catch(e){document.querySelector('footer').append(' · 계정 연결 오류: 브라우저 저장만 사용합니다.');client=null;user=null}await load()}start();
-</script></body></html>
+
+<main class="shell">
+  <section class="hero">
+    <div class="hero-left">
+      <span class="hero-eyebrow">HITOP · REAL ESTATE INTELLIGENCE</span>
+      <h1>국내 부동산 소재 정보센터</h1>
+      <p>파주·운정부터 국내 부동산 시장까지, 매일 새로운 소재를 한곳에서 확인하고 제작 의뢰로 바로 연결합니다.</p>
+    </div>
+    <div class="hero-right">
+      <a class="btn" href="./?office=hitop&tab=request">← 콘텐츠 제작실</a>
+      <button id="reload" type="button" class="btn btn-primary">↻ 새로고침</button>
+    </div>
+  </section>
+
+  <section class="metrics" aria-label="소재 현황">
+    <button type="button" class="metric m-total" id="metricTotal">
+      <div class="metric-meta">
+        <small>수집 자료</small>
+        <b id="total">—</b>
+      </div>
+      <div class="metric-icon" aria-hidden="true">📰</div>
+    </button>
+    <button type="button" class="metric m-rec" id="metricRec">
+      <div class="metric-meta">
+        <small>우선 추천 (★5)</small>
+        <b id="recommended">—</b>
+      </div>
+      <div class="metric-icon" aria-hidden="true">★</div>
+    </button>
+    <button type="button" class="metric m-saved" id="metricSaved">
+      <div class="metric-meta">
+        <small>보관한 소재</small>
+        <b id="saved">—</b>
+      </div>
+      <div class="metric-icon" aria-hidden="true">📌</div>
+    </button>
+  </section>
+
+  <section class="toolbar" aria-label="검색 및 필터">
+    <div class="toolbar-top">
+      <div class="search-wrap">
+        <span class="search-icon" aria-hidden="true">🔍</span>
+        <input id="query" name="news-search-q" class="search-input" type="search" autocomplete="off" data-lpignore="true" data-form-type="other" readonly placeholder="기사 제목, 언론사·출처 검색..." aria-label="검색">
+      </div>
+      <button id="resetBtn" type="button" class="btn btn-sm" hidden>필터 초기화</button>
+    </div>
+    <div class="filter-rows">
+      <div class="filter-row">
+        <span class="filter-label">분류</span>
+        <div id="categoryChips" class="chip-group" role="group" aria-label="카테고리 필터"></div>
+      </div>
+      <div class="filter-row">
+        <span class="filter-label">상태</span>
+        <div id="statusChips" class="chip-group" role="group" aria-label="제작 상태 필터"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="status-bar">
+    <p id="info" class="notice" role="status">수집 자료 확인 중...</p>
+    <span id="resultCount" class="result-count"></span>
+  </div>
+
+  <div class="list" id="list"></div>
+
+  <footer>
+    <div>추천 별점은 검색 분류에 따른 초기 우선순위이며 AI 분석 결과가 아닙니다. 기사 내용과 발표일은 원문에서 확인하세요.</div>
+    <div>로그인 시 제작 상태는 개인 계정에 저장됩니다. 비로그인 상태에서는 현재 브라우저에만 저장됩니다. <span id="syncNote" class="sync-note"></span></div>
+  </footer>
+</main>
+
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script>
+const $ = id => document.getElementById(id);
+const STATUS_LIST = ['미제작', '보관', '제작 예정', '제작 중', '발행 완료'];
+const CAT_CLASS = {
+  '파주 소식': 'cat-paju',
+  'LH 토지공고 (경기)': 'cat-lh',
+  '시장·거래 동향': 'cat-market',
+  '정책·금융': 'cat-policy',
+  '세금': 'cat-tax',
+  '법률': 'cat-law',
+};
+
+let items = [];
+let states = {};
+let client = null;
+let user = null;
+let activeCat = '';
+let activeStatus = '';
+let onlyRecommended = false;
+let toastTimer = null;
+
+try {
+  states = JSON.parse(localStorage.getItem('hitop-news-status-v1') || '{}');
+} catch {}
+
+function showToast(msg) {
+  const t = $('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => t.classList.remove('show'), 2400);
+}
+
+function el(tag, value, cls) {
+  const e = document.createElement(tag);
+  if (value !== undefined && value !== null && value !== '') e.textContent = value;
+  if (cls) e.className = cls;
+  return e;
+}
+
+function makeChip(label, count, isActive, onClick) {
+  const b = el('button', '', 'chip' + (isActive ? ' active' : ''));
+  b.type = 'button';
+  b.append(document.createTextNode(label));
+  if (typeof count === 'number') {
+    b.append(el('span', String(count), 'cnt'));
+  }
+  b.onclick = onClick;
+  return b;
+}
+
+async function setState(id, state) {
+  if (client && user) {
+    const { error } = await client
+      .from('property_news_personal_state')
+      .upsert({ user_id: user.id, news_id: id, status: state, updated_at: new Date().toISOString() });
+    if (error) {
+      alert('서버 저장 실패: ' + error.message);
+      return;
+    }
+  }
+  states[id] = state;
+  try {
+    localStorage.setItem('hitop-news-status-v1', JSON.stringify(states));
+  } catch {
+    alert('브라우저 저장이 제한되어 있습니다.');
+  }
+  showToast(state === '미제작' ? '상태를 초기화했습니다.' : `'${state}' 상태로 저장했습니다.`);
+  render();
+}
+
+function renderFilters() {
+  const catWrap = $('categoryChips');
+  catWrap.replaceChildren();
+  const cats = [...new Set(items.map(x => x.category))];
+  catWrap.append(makeChip('전체', items.length, !activeCat && !onlyRecommended, () => {
+    activeCat = '';
+    onlyRecommended = false;
+    render();
+  }));
+  for (const cat of cats) {
+    const cnt = items.filter(x => x.category === cat).length;
+    catWrap.append(makeChip(cat, cnt, activeCat === cat && !onlyRecommended, () => {
+      activeCat = activeCat === cat ? '' : cat;
+      onlyRecommended = false;
+      render();
+    }));
+  }
+
+  const stWrap = $('statusChips');
+  stWrap.replaceChildren();
+  stWrap.append(makeChip('모든 상태', items.length, !activeStatus, () => {
+    activeStatus = '';
+    render();
+  }));
+  for (const st of STATUS_LIST) {
+    const cnt = items.filter(x => (states[x.id] || '미제작') === st).length;
+    stWrap.append(makeChip(st, cnt, activeStatus === st, () => {
+      activeStatus = activeStatus === st ? '' : st;
+      render();
+    }));
+  }
+}
+
+function render() {
+  const q = $('query').value.trim().toLowerCase();
+  $('total').textContent = items.length;
+  $('recommended').textContent = items.filter(x => x.score === 5).length;
+  $('saved').textContent = items.filter(x => states[x.id] === '보관').length;
+
+  renderFilters();
+
+  const hasFilter = Boolean(q || activeCat || activeStatus || onlyRecommended);
+  $('resetBtn').hidden = !hasFilter;
+
+  const rows = items.filter(x => {
+    const curState = states[x.id] || '미제작';
+    if (onlyRecommended && x.score !== 5) return false;
+    if (activeCat && activeCat !== x.category) return false;
+    if (activeStatus && activeStatus !== curState) return false;
+    if (q && !(x.title + ' ' + x.source).toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  $('resultCount').textContent = hasFilter
+    ? `검색 결과 ${rows.length}건 / 전체 ${items.length}건`
+    : `총 ${rows.length}건`;
+
+  const list = $('list');
+  list.replaceChildren();
+
+  if (!rows.length) {
+    list.append(el('div', '조건에 맞는 수집 자료가 없습니다.', 'empty-card'));
+    return;
+  }
+
+  for (const x of rows) {
+    const curState = states[x.id] || '미제작';
+    const card = el('article', '', 'news-card');
+
+    // Header row: category + stars + state pill
+    const head = el('div', '', 'card-head');
+    const badges = el('div', '', 'card-badges');
+    badges.append(el('span', x.category, 'tag ' + (CAT_CLASS[x.category] || '')));
+    const score = Number(x.score) || 4;
+    badges.append(el('span', '★'.repeat(score) + '☆'.repeat(Math.max(0, 5 - score)), 'stars'));
+    if (score === 5) badges.append(el('span', '우선 추천', 'rec-pill'));
+    head.append(badges);
+
+    const statePill = el('span', curState, 'state-pill');
+    statePill.dataset.state = curState;
+    head.append(statePill);
+    card.append(head);
+
+    // Title
+    const h2 = el('h2');
+    if (/^https:\/\//.test(x.url)) {
+      const a = el('a', x.title);
+      a.href = x.url;
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      h2.append(a);
+    } else {
+      h2.textContent = x.title;
+    }
+    card.append(h2);
+
+    // Meta line
+    const meta = el('div', '', 'card-meta');
+    meta.append(el('span', x.source || '언론사', 'source'));
+    meta.append(document.createTextNode(' · '));
+    meta.append(el('span', x.date ? new Date(x.date).toLocaleString('ko-KR') : '날짜 미확인'));
+    card.append(meta);
+
+    // Actions row
+    const actions = el('div', '', 'card-actions');
+
+    const stateGroup = el('div', '', 'action-group');
+    for (const st of ['보관', '제작 예정', '제작 중', '발행 완료']) {
+      const b = el('button', st, 'state-btn' + (curState === st ? ' is-active' : ''));
+      b.type = 'button';
+      b.onclick = () => setState(x.id, st);
+      stateGroup.append(b);
+    }
+    if (curState !== '미제작') {
+      const resetStateBtn = el('button', '초기화', 'state-btn reset-btn');
+      resetStateBtn.type = 'button';
+      resetStateBtn.onclick = () => setState(x.id, '미제작');
+      stateGroup.append(resetStateBtn);
+    }
+
+    const utilGroup = el('div', '', 'action-group');
+    if (/^https:\/\//.test(x.url)) {
+      const orig = el('a', '원문 보기 ↗', 'btn btn-sm');
+      orig.href = x.url;
+      orig.target = '_blank';
+      orig.rel = 'noopener noreferrer';
+      utilGroup.append(orig);
+    }
+    const copyBtn = el('button', '소재 복사', 'btn btn-sm');
+    copyBtn.type = 'button';
+    copyBtn.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(x.title + '\n출처: ' + x.source + '\n' + x.url);
+        showToast('소재를 복사했습니다. 제작 의뢰에 붙여 넣으세요.');
+      } catch {
+        alert('복사 실패: 원문 링크를 이용하세요.');
+      }
+    };
+    utilGroup.append(copyBtn);
+
+    const sendBtn = el('button', '제작 의뢰로 보내기 →', 'btn btn-sm btn-primary');
+    sendBtn.type = 'button';
+    sendBtn.onclick = () => {
+      try {
+        sessionStorage.setItem('hitop-news-handoff', x.title + '\n출처: ' + x.source + '\n' + x.url);
+        location.href = './?office=hitop&tab=request';
+      } catch {
+        alert('소재 복사 후 제작 의뢰에 붙여 넣으세요.');
+      }
+    };
+    utilGroup.append(sendBtn);
+
+    actions.append(stateGroup, utilGroup);
+    card.append(actions);
+    list.append(card);
+  }
+}
+
+async function load() {
+  const infoEl = $('info');
+  infoEl.className = 'notice';
+  infoEl.textContent = '수집 자료를 불러오는 중...';
+  try {
+    const r = await fetch('./data/property-news.json?t=' + Date.now());
+    if (!r.ok) throw Error('HTTP ' + r.status);
+    const d = await r.json();
+    items = (d.items || []).filter(x => !String(x.category || '').startsWith('해외'));
+    const hasErr = Boolean(d.errors && d.errors.length);
+    infoEl.className = 'notice' + (hasErr ? ' has-warn' : '');
+    infoEl.textContent =
+      '마지막 수집: ' +
+      new Date(d.updated).toLocaleString('ko-KR') +
+      (hasErr ? ' · 일부 수집 실패: ' + d.errors.join(', ') : '');
+    render();
+  } catch (e) {
+    infoEl.className = 'notice has-warn';
+    infoEl.textContent = '아직 수집 자료를 불러오지 못했습니다. GitHub Actions 첫 실행 및 배포 상태를 확인하세요.';
+    render();
+  }
+}
+
+// 브라우저 자동완성 방지 (사용자 입력 시점에만 readonly 해제)
+const queryInput = $('query');
+const unlockQuery = () => {
+  if (queryInput.hasAttribute('readonly')) queryInput.removeAttribute('readonly');
+};
+queryInput.addEventListener('pointerdown', unlockQuery);
+queryInput.addEventListener('touchstart', unlockQuery, { passive: true });
+queryInput.addEventListener('focus', unlockQuery);
+queryInput.addEventListener('input', render);
+
+$('reload').onclick = load;
+$('resetBtn').onclick = () => {
+  queryInput.value = '';
+  activeCat = '';
+  activeStatus = '';
+  onlyRecommended = false;
+  render();
+};
+$('metricTotal').onclick = () => {
+  activeCat = '';
+  activeStatus = '';
+  onlyRecommended = false;
+  render();
+};
+$('metricRec').onclick = () => {
+  activeCat = '';
+  activeStatus = '';
+  onlyRecommended = !onlyRecommended;
+  render();
+};
+$('metricSaved').onclick = () => {
+  onlyRecommended = false;
+  activeStatus = activeStatus === '보관' ? '' : '보관';
+  render();
+};
+
+async function start() {
+  queryInput.value = '';
+  try {
+    client = window.supabase.createClient(
+      'https://xaxbkdnrzsghsabkdvzj.supabase.co',
+      'sb_publishable_gqNFRMHb6yYKvqFnQurPKQ_7gGhURVd'
+    );
+    const { data } = await client.auth.getUser();
+    user = data.user;
+    if (user) {
+      states = {};
+      const { data: rows, error } = await client
+        .from('property_news_personal_state')
+        .select('news_id,status')
+        .eq('user_id', user.id);
+      if (error) throw error;
+      for (const r of rows) states[r.news_id] = r.status;
+      $('syncNote').textContent = '· 계정 저장 연결됨';
+    } else {
+      $('syncNote').textContent = '· 계정 저장을 사용하려면 콘텐츠 제작실에서 로그인하세요.';
+    }
+  } catch (e) {
+    $('syncNote').textContent = '· 계정 연결 오류: 브라우저 저장만 사용합니다.';
+    client = null;
+    user = null;
+  }
+  await load();
+}
+start();
+</script>
+</body>
+</html>
