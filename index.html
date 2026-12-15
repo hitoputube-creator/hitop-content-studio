@@ -319,6 +319,7 @@ html[data-office-theme="ktop"] .hitop-only{display:none!important}
     </div>
 
     <div class="rq-actions">
+      <button type="button" class="btn primary hitop-only" id="rqToBoard" title="의뢰 내용을 콘텐츠 보드의 자료 가져오기로 보내 소재 카드로 만듭니다">콘텐츠 보드로 보내기</button>
       <button type="button" class="btn primary" id="rqCopy">의뢰서 복사</button>
       <button type="button" class="btn" id="rqToAi">AI 글쓰기에서 이어서</button>
       <button type="button" class="btn" id="rqReset">처음부터 다시</button>
@@ -329,7 +330,8 @@ html[data-office-theme="ktop"] .hitop-only{display:none!important}
 
   <section class="card flow-wrap" id="stepFlow">
     <h2>작업 순서</h2>
-    <p class="rq-lead" style="margin-top:-4px">외부 도구를 쓸 때의 권장 순서입니다. 필요한 작업만 진행하세요.</p>
+    <p class="rq-lead hitop-only" style="margin-top:-4px"><b>콘텐츠 보드로 보내면</b> 소재 카드가 되어 초안 → 이미지 → 저장 → 발행까지 보드 한곳에서 이어집니다.</p>
+    <p class="rq-lead" style="margin-top:-4px">아래는 외부 도구를 직접 쓸 때의 순서입니다. 필요한 작업만 진행하세요.</p>
     <ol class="flow" id="flowList">
       <li data-st="1"><span class="no">1</span><span class="who">인스팅크트</span><b>내용 원본 + 채널별 작업지시서</b><p>의뢰서를 붙여 넣어 글 원본과 채널별 지시서를 받습니다. <span class="hitop-only">AI 글쓰기에서도 초안을 만들 수 있어요.</span></p></li>
       <li data-st="2"><span class="no">2</span><span class="who">ChatGPT</span><b>헤더 이미지</b><p>지시서대로 대표 이미지를 만듭니다. 이미지 탭에서도 직접 만들 수 있어요.</p><button type="button" class="go-tab" data-go="image">이미지 만들기 열기 →</button></li>
@@ -1501,6 +1503,8 @@ $('btnZip').addEventListener('click', async function () { var b = this, old = b.
   document.addEventListener('change',function(e){if(e.target.name==='rqType'||e.target.name==='rqCh'){save();flow()}if(e.target.id==='rqFile'){Array.prototype.forEach.call(e.target.files,function(f){files.push(f)});savedFileNames=savedFileNames.filter(function(n){return !files.some(function(f){return f.name===n})});e.target.value='';drawFiles();save()}});
   document.addEventListener('input',function(e){if(e.target.id==='rqTopic')save()});
   document.addEventListener('click',function(e){var oldRm=e.target.closest&&e.target.closest('[data-rm-saved]');if(oldRm){savedFileNames.splice(+oldRm.getAttribute('data-rm-saved'),1);drawFiles();save();return}var rm=e.target.closest&&e.target.closest('[data-rm]');if(rm){files.splice(+rm.getAttribute('data-rm'),1);drawFiles();save();return}if(e.target.closest&&e.target.closest('#rqImportLegacy')){var d=legacy();if(!d){say('가져올 이전 임시저장 내용이 없습니다.');return}applyDraft(d);save();$('rqLegacyNotice').hidden=true;flow();say('이전 내용을 현재 사무소 임시저장으로 가져왔습니다.');return}if(e.target.closest&&e.target.closest('#rqCopy')){if(!checked('rqCh').length&&!$('rqTopic').value.trim()){say('채널이나 주제를 먼저 적어 주세요.');return}copy(build()).then(function(){say('복사했습니다. 인스팅크트에 붙여 넣으세요.')},function(){say('복사하지 못했습니다. 다시 눌러 주세요.')});return}if(e.target.closest&&e.target.closest('#rqToAi')){if(!checked('rqCh').length&&!$('rqTopic').value.trim()){say('채널이나 주제를 먼저 적어 주세요.');return}handoff();return}if(e.target.closest&&e.target.closest('#rqReset')){document.querySelectorAll('input[name="rqCh"]').forEach(function(x){x.checked=false});document.querySelector('input[name="rqType"]').checked=true;$('rqTopic').value='';files=[];savedFileNames=[];drawFiles();save();flow();say('현재 사무소의 임시저장 내용을 비웠습니다.')}});
+  /* 콘텐츠 보드로 보내기: 같은 사이트(github.io)의 localStorage에 의뢰를 남기고 보드를 연다. 보드가 읽어 자료 가져오기 창을 채운다. */
+  document.addEventListener('click',function(e){if(!(e.target.closest&&e.target.closest('#rqToBoard')))return;var ch=checked('rqCh'),topic=$('rqTopic').value.trim();if(!ch.length||!topic){say('채널을 고르고 주제·자료를 적어 주세요.');return}var map={'블로그':'블로그','네이버카페':'네이버카페','스레드':'스레드','유튜브쇼츠':'유튜브','인스타동영상':'인스타'},channels=[],formats={};ch.forEach(function(c){var b=map[c];if(!b)return;if(channels.indexOf(b)<0)channels.push(b);if(c==='유튜브쇼츠'||c==='인스타동영상')formats[b]='모션그래픽'});var names=files.map(function(f){return f.name}).concat(savedFileNames),text=topic+(names.length?'\n\n첨부파일명: '+names.join(', ')+' (파일은 보드에서 직접 올려 주세요)':'');try{localStorage.setItem('hitop_cb_import_handoff_v1',JSON.stringify({v:1,ts:Date.now(),office:'hitop',type:checked('rqType')[0]||'',channels:channels,formats:formats,text:text}))}catch(err){say('브라우저 저장소를 쓸 수 없어 보내지 못했습니다. 의뢰서 복사를 이용해 주세요.');return}window.open('https://hitoputube-creator.github.io/hitop-ai-workcenter/content-board.html?import=1','_blank','noopener');say('콘텐츠 보드에서 자료 가져오기 창이 열립니다. 확인 후 카드를 만들어 주세요.')});
   load();if(officeId==='hitop'){try{var incoming=sessionStorage.getItem('hitop-news-handoff');if(incoming){var topic=$('rqTopic');if(!topic.value.trim()||confirm('기존 제작 의뢰에 새 소재를 추가할까요?')){topic.value=[topic.value.trim(),incoming].filter(Boolean).join('\n\n');save();sessionStorage.removeItem('hitop-news-handoff');}}}catch(e){}}var old=legacy();if(old&&!localStorage.getItem(KEY))$('rqLegacyNotice').hidden=false;flow();drawFiles();
 })();
 </script>
