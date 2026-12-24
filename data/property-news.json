@@ -1,11 +1,68 @@
 {
-  "updated": "2026-12-23T13:55:20.186385+00:00",
+  "updated": "2026-12-24T02:41:32.013648+00:00",
   "lhOfficial": false,
   "errors": [
     "LH 공식 API: HTTPError",
-    "LH 토지공고 (경기): HTTPError"
+    "파주 소식: HTTPError",
+    "시장·거래 동향: HTTPError",
+    "정책·금융: HTTPError",
+    "법률: HTTPError"
   ],
   "items": [
+    {
+      "id": "e05336a1e9b453be11b2ab89",
+      "title": "“상가 투자 땐 8개월 월세 면제 혜택” 매수인 몰래 ‘뒷계약’ 숨긴 분양업체",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EN0pUbGxGMUZCR2hxc1BsWlhRYWNPWVBjUi1Na29Zc1EyazUtN2VVRUpNOEZmMUJSRmlvSW5fQm43Q0FYZExlaVY5QjNoc1VNYW5yY3Vn?oc=5",
+      "source": "헤럴드경제",
+      "date": "2026-12-24T02:36:36+00:00",
+      "category": "시장·거래 동향",
+      "score": 4
+    },
+    {
+      "id": "c9a8b4ba2b3eaeeb6bff1b09",
+      "title": "대법원 “재건축 소형주택은 취득세 비과세 대상”",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vV1h4MnluMDdfeEJ5b2loMk82U3VZNkE4WE1QSUdsTGphcEc0S2hQLUlaQmVFWEYxNExncVNYZ0hEMkl2MUNfN3VfOTludkRpdHJzZGR2dDZlTm1NYVZSUEdYd0tKNFUw?oc=5",
+      "source": "한국주택경제신문",
+      "date": "2026-12-24T02:09:55+00:00",
+      "category": "세금",
+      "score": 4
+    },
+    {
+      "id": "2274f6fe43913ef0ca00b673",
+      "title": "경남도, 재개발·재건축 표준정관 시행…조합원 권익 보호",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1RMHJaZXZSd01IYktyTERocUluZlBjWFFuVGc2SlpxeWhiM24xbUh1Wmh4dXBpeGNOYnlfUDJnMnJpRnRlU2RsREQ2YzN1X2o4YjlxYUc4NjlCT2w2Mkh3aXJxY2lyTVhTWmFLRkd5S0E?oc=5",
+      "source": "신아일보",
+      "date": "2026-12-24T01:35:23+00:00",
+      "category": "정책·금융",
+      "score": 4
+    },
+    {
+      "id": "8bf5154b056842de524fca4b",
+      "title": "경남도, 투명한 재개발·재건축 '도시정비사업 표준정관' 제정",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1rNDVwbm1hSHpqRlA0Zl82MEdMTFJFSjc3TXEtM2dkTGNNNHl0aEFNcnJ6aXFoRkRDWmJaejlWUDdvenQ1a1E2czUwRlpLQ2JCZllFT3kzYklhUkXSAWBBVV95cUxPZ3UwUWVhNXljakNPNkNhTkJ4dS1LRkZHajAxa0kxQ0JwNkFDQ1ptekdOenFqVkFQMURmRDVOQlo3em92enpOOWpETDR5a2ZudThHcUI5d0VpaVcybFRSQWg?oc=5",
+      "source": "연합뉴스",
+      "date": "2026-12-24T01:17:02+00:00",
+      "category": "정책·금융",
+      "score": 4
+    },
+    {
+      "id": "d413956d5f1fafa3f9a680de",
+      "title": "파주 경의중앙선 지하화, 국가계획 반영…운정 일대 개발 기대",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YelNQcmhYbXpjN2d0eVRDQ0ZVQVJLQUZGSnV6cVMwZmo0MlJoX09DZVQ4TU1fVm1NLUl2SUZUTVI0NkhpZWVPa0hFd2ZsbXBCbWNNVi03Yi1sSE9TS2o2M1BETHc?oc=5",
+      "source": "https://www.ppss.kr/",
+      "date": "2026-12-24T00:02:37+00:00",
+      "category": "파주 소식",
+      "score": 5
+    },
+    {
+      "id": "ca467b5d0103519b4220c5a3",
+      "title": "10년 거주 1주택 양도 기본공제 2500만원⋯다주택 중과 한시 완화 [2027 새해부터 달라지는 세법]",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41azlLREhiQXJPUTNJQlBBb09CVEItaFIzWWVBbTNyc0YzcTBkSTZubnNfYVN5NzhvdGR6SVljNzJNQkRkMkJleF9yeVFEWFQtdURkbjNsRkIwdGhmNHIw?oc=5",
+      "source": "조세일보",
+      "date": "2026-12-23T22:00:00+00:00",
+      "category": "세금",
+      "score": 4
+    },
     {
       "id": "b9399fc9f3bf9c4346200bb6",
       "title": "이 대통령 \"불법투기 대응 강화\"‥부동산 대책회의 주재",
@@ -103,6 +160,15 @@
       "source": "하우징헤럴드",
       "date": "2026-12-23T01:49:59+00:00",
       "category": "정책·금융",
+      "score": 4
+    },
+    {
+      "id": "1ccc99233b20eb13a23fd9c4",
+      "title": "경희사이버대 자산관리학부, 상속세·부동산 경매 실무 특강 개최",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9BWTNjTmxrNy1JdWkzTDlVc1NLOEVOSEhiSHpkRklJeWhqUE9BdU8tbVVLdm5uR3FyLU1KWTljMzlZbWlwTUI1OUhwTmJDZTFOcWhvUFFuM3FPV281c3luQ2d3?oc=5",
+      "source": "이코노미스트",
+      "date": "2026-12-23T01:33:00+00:00",
+      "category": "세금",
       "score": 4
     },
     {
@@ -1879,30 +1945,12 @@
       "score": 5
     },
     {
-      "id": "2cfb7ab4a06d36999dc5cb7c",
-      "title": "[대출 총량제②] 월별 한도도 소진…차주별 DSR 대안론",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rNHpIcmNRSHNOTHJCVmRwZVJNTTRLbVBVMDBKXzQ3VE1vamU0al9fbVBsZjhyWGVSSTlBSE9Yc09OQVJzbGM5MEV6Sy0wWTFxYXBlV0JDMjhSbVZ2SVNVaHBYWlNqS3M?oc=5",
-      "source": "자본시장뉴스",
-      "date": "2026-12-15T05:00:00+00:00",
-      "category": "정책·금융",
-      "score": 4
-    },
-    {
       "id": "ac307c741bde8dd0e9e1b6e5",
       "title": "아파트 매매 거래량 \"서울 반토막 날 때 세종은 60% 늘었다\"",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1SNDgwYlBQbmVRZ3pQVnozSlJkSE9RRHhONE1vcF9tNDBSa1pGVXVKU1dGa2E5UHAwdERlWElZY0RjMnpCSGs0X093TnlDYTZ4YURGZ2QycXNIRkFONmhkV19jNnNRZlgtVzhJ?oc=5",
       "source": "메트로세종",
       "date": "2026-12-15T04:53:04+00:00",
       "category": "시장·거래 동향",
-      "score": 4
-    },
-    {
-      "id": "35856e70693866ab631d0de7",
-      "title": "도시정비사업 소형주택 공급 늘린다…공원·녹지 기준 완화",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1qcjRoNEllLWVoWWRza1JUenF0bk5oQmF3eVVQR1VHSjZfcXRNLXZDMzlwOVRJVVpLQVV4MDI4X3hqdUNsUUN3amxWTTVuLWdqZDBHa1c5Y1AzS1dNUy0wN0RBZ1pneHZsTF9n?oc=5",
-      "source": "BBS 불교방송",
-      "date": "2026-12-15T04:41:54+00:00",
-      "category": "정책·금융",
       "score": 4
     },
     {
@@ -2182,15 +2230,6 @@
       "source": "조세일보",
       "date": "2026-12-14T02:39:22+00:00",
       "category": "세금",
-      "score": 4
-    },
-    {
-      "id": "2b18aaae9926d394395f8f75",
-      "title": "서울 6억~9억원대 아파트값 20.8% 상승…고가 주택은 하락",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE95ellfOGhIY2ZISTFQV1pYLVBtdEdILUhBS2JBZHdPSU1xOUxDT3hqVU10NWsyVkZZTzgtbEFVa2dFZlNhREl3OEVMWEZBTUJrS29Oc210ZEtRUDY5UmVaTlZocjJxV21RZUUwT9IBcEFVX3lxTE40cEJJZ3M2SHBST2pNbzdLLUU2QmF3dGVUWDU1WG8yRDUzeXBkNW5xWUZZckNTQXRIc3JxcEJaRHJsNGEtd0l3dGt2am5rT3YwVWxXWUxpZGxKS2JVVnZsNkE0SWwyNE81YS1Ya2NLY3k?oc=5",
-      "source": "미디어스",
-      "date": "2026-12-14T02:11:19+00:00",
-      "category": "시장·거래 동향",
       "score": 4
     },
     {
@@ -2581,15 +2620,6 @@
       "score": 4
     },
     {
-      "id": "002915ba754fc817f1316d84",
-      "title": "정부가 던진 세금 폭탄에 부동산 민심 폭발",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBMUEZ1dDQxVFo0TjAyYWoxU1FfTFJmOXRhVnNla0dYUzRhTWlWVEZWR3g0ZkZFdUNPcFZjTWlwWi1fQVJ3ZDRqMDJacDkxaU9BUHdGVFFHeXlqSkRPTERBc1VzSDdBdk1tdURqRjNR0gFyQVVfeXFMT2x5TGFtWXUzVnVWSkgxdHVaNVlOZmhyMFc0c19IU1Iyb2NrdkNJTmNlaXRRMV8zVFZqajFiY09FZHNvcTJTOXctSURjX3A5QzRySGVfODFHaVZ2QUhfQ0VtX3MxQTFzVm10NWRmNUtEd0xR?oc=5",
-      "source": "도시정비",
-      "date": "2026-12-08T08:00:00+00:00",
-      "category": "세금",
-      "score": 4
-    },
-    {
       "id": "d97214a5589e68972c3daf3a",
       "title": "파주 시민단체 \"3호선 연장, 희망 고문 대신 구체적 로드맵 밝혀야\"",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB0YTkzblZJczVIOVVLUllFaVZiM3NScW5OYjh1TG5yd05QNnBibjE3Y2VYUXo3X1VQZjhTUzFZU3l5V1I4cUNtZnVuNzZXbWQyeVQyeG45NThRUQ?oc=5",
@@ -2597,33 +2627,6 @@
       "date": "2026-12-08T08:00:00+00:00",
       "category": "파주 소식",
       "score": 5
-    },
-    {
-      "id": "a3167c170bba13015d6fcd1f",
-      "title": "3호선 파주연장 또 반영 … 이제는 착공으로 보여줘야",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DblJKOTU0blBIbDFjaE4ydnNnOVZiY1NqTHBneC1vdkxYWnhmLVJ6am9abEhTVXJBYldaOXFqNVJDWVdWc0g5bVV6akJjTGNwc2JEb0t0a0RHOW5nZE1sSzNSS3B2TjBXME1N?oc=5",
-      "source": "파주타임스",
-      "date": "2026-12-08T08:00:00+00:00",
-      "category": "파주 소식",
-      "score": 5
-    },
-    {
-      "id": "28a37eaa769e36ebbe5fea05",
-      "title": "놀리고 있는 농지·임야·나대지 등 비사업용 토지 2028년부터 ‘양도세 폭탄’",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV3BrQm5mMWxFUU5Wc1hEc0Zfd0N3aHFYRDQwbTdLeEtxeXFrNDVUN2V3V0doZktQTjA1YWpYNjNtREF0aC01dUJ4cmI5cFl2NDUxMmxPbl9FRHpMM0JsdU5GOFozYlVRZ3VsTW9TLXZhM09LOURZc19NdXpfQUNTeUhZWDdEUmtabHVlVGl3?oc=5",
-      "source": "조선일보",
-      "date": "2026-12-07T15:32:00+00:00",
-      "category": "세금",
-      "score": 4
-    },
-    {
-      "id": "4c4a50b224344702cf94b335",
-      "title": "뉴스IN｜이소영의 ‘주가 누르기 방지법’…낮은 주가로 절세하던 시대 바뀌나",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9QdkdDZVJGSVZIVTNSX2RPQTZrWFFLckZhNmpHS0p5azAtSlM4TV81UzNKdDdXQl9zNjRUbGtpQ3JhQklQVkxlUWMxb3htMDlReDBRS3lzd1dvaENVMDFyeUVIc2hGc3dsdlE?oc=5",
-      "source": "OBC 뉴스",
-      "date": "2026-12-07T14:37:37+00:00",
-      "category": "세금",
-      "score": 4
     },
     {
       "id": "ca4f1072d03ecd56c0ca0a4e",
