@@ -1,10 +1,55 @@
 {
-  "updated": "2026-12-25T02:37:41.135797+00:00",
+  "updated": "2026-12-25T13:55:33.918637+00:00",
   "lhOfficial": false,
   "errors": [
-    "LH 공식 API: HTTPError"
+    "LH 공식 API: URLError"
   ],
   "items": [
+    {
+      "id": "2d8e7c6c4c607c831940c14e",
+      "title": "고준호, 파주 경의중앙선 지하화 재정부담 우려…“개발 청사진보다 재원 공개가 먼저”",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ha0pDMkdVTnZnTnhWcFVEUjZoRkI2WUE1bW5kZTVzby01WEFmanpqTFQ5SEhnSXZjSG41b1RFMGUxZndyRVNEZzNSNEFjcXVHM09kQ2RGTXFnbVBnVTJCdTlJOTZnOGFGcURBTG93?oc=5",
+      "source": "투어코리아",
+      "date": "2026-12-25T05:14:38+00:00",
+      "category": "파주 소식",
+      "score": 5
+    },
+    {
+      "id": "dee30bc4e8ce3d2b7839f0ec",
+      "title": "재개발·재건축 갈등 예방 나선 부천시...정비사업 전문가지원단 확대",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4VGVCUWljV3BIcU1wRkxTZF91UTZWVzRTZlIxZ01wNS1ZUTRFUUJLZGNxaGMwR1p2alNlQ2pJRmVuY01VTndMakxBVDlBak9DWk9PRlFuRDNkQTA?oc=5",
+      "source": "경기일보",
+      "date": "2026-12-25T05:09:37+00:00",
+      "category": "정책·금융",
+      "score": 4
+    },
+    {
+      "id": "5a602b220697e1e066d27e58",
+      "title": "권리금반환소송, 대출 낄 새 임차인 거절해도 될까",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBjWllFbWdzMmt2UmRrN1BYMlZ5azNLTVJFLUh4QXIxdjFPUG9nQ0xkRy1FX2N4Z3dOTUdfVnMzb1NEUWRTOEJoM1ItM3RQV184cENfeHhoWVFvWko4NHBzX05QSmJQSmc?oc=5",
+      "source": "공감신문",
+      "date": "2026-12-25T04:19:10+00:00",
+      "category": "법률",
+      "score": 4
+    },
+    {
+      "id": "4ad18c4dc8c691e1e3919045",
+      "title": "파주도시공사, 제2회 도시아카데미 개최… 내부 전문가가 실전 노하우 전수",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWOUpZLWp6bWJvMWwwUlFMNHFNT1h4cTh6aU9jMS1SNE9feVhJbnFFajNqdmU4ZG9MWjNvcjczc2k2TDI2aEdqbHhYVjRZS1A2ejZVaWVBa2hBOEtJVS1tMzJCWjJDc1U?oc=5",
+      "source": "파주에서신문",
+      "date": "2026-12-25T03:24:33+00:00",
+      "category": "파주 소식",
+      "score": 5
+    },
+    {
+      "id": "4b8bea6509610a8a99e519c1",
+      "title": "경상남도 재개발·재건축 ‘정비사업 표준정관’ 제정",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WbVZ0bnZxOXNMclg0SGJvV0lvWjJ1VEdhSmRSa2FxQTJrck5zTVZXeGlXSi13NUZ3RE0wSXhrUGZkRXhEWjFPdWVOYWJ1SmRkQUV0WGU3eC1KZ28?oc=5",
+      "source": "KBS 뉴스",
+      "date": "2026-12-25T00:10:00+00:00",
+      "category": "정책·금융",
+      "score": 4
+    },
     {
       "id": "78c4b0f215bd8eb9866873d7",
       "title": "전세권 등기와 확정일자 절차 비용…경매 배당 보호 방식 비교",
@@ -150,6 +195,15 @@
       "score": 4
     },
     {
+      "id": "b0bfbe3e6371c4762be22aaf",
+      "title": "경남도, 24일부터 재개발·재건축 표준정관 제정·시행",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvMjJVUlkzRVQ1UjZQZnJRVlo4VEY3RHdHVGNBTWRIdzNGUWJadkhGRGlKN1RfZUpyOHVSVGZKQVRxbmF3NnNrSjJrMkJ0N2RPU0YxVVhwd1cyakx5YlVWaWRFSjlKZVNz?oc=5",
+      "source": "한국주택경제신문",
+      "date": "2026-12-24T03:17:55+00:00",
+      "category": "정책·금융",
+      "score": 4
+    },
+    {
       "id": "0388d7efd624260485b57892",
       "title": "서해구, 원도심 재개발·재건축 속도",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1VeGVlU1ZKOFBjR0N4cHdJUGFRTkJEbzV6SlY0OGFScGFCcnJoZm1Kd0tJMUlUUlJyV0gzM092SjdoV2IzVURsTXdqbkVhYS1OMUdfSUxkV1p2Z1FVUXdSSGpkMnBVN0E4?oc=5",
@@ -281,6 +335,15 @@
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBoZUdNNzVsVDRubEVPMU1oVVNCZy0zR1h3NmhsOEFUVm5ZX05aR0hWMGg4OGxfd2dJR2lOSGZZY2ZqTHJZa3ozZFNCeHZOY1N4d1l0TURoZEZiUQ?oc=5",
       "source": "한국경제",
       "date": "2026-12-23T08:34:28+00:00",
+      "category": "정책·금융",
+      "score": 4
+    },
+    {
+      "id": "aafe3bbfd1fb2d1739af7fce",
+      "title": "재건축 명도에 재개발 보상 잣대 안 된다 [조운 정비사업리포트]",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1IanZNRVVzR0g5M2p5a1dpQ0ZtOE5HYmdYRjBNaHBvdGYxZTBXdExuai1rTjMtWnN4aTBWbzVZTUhSYUFWSy1aYkdjbE1QS2xpbE1Faw?oc=5",
+      "source": "매일경제",
+      "date": "2026-12-23T08:00:00+00:00",
       "category": "정책·금융",
       "score": 4
     },
@@ -454,6 +517,15 @@
       "date": "2026-12-22T22:11:00+00:00",
       "category": "세금",
       "score": 4
+    },
+    {
+      "id": "e33975a81c9efa036188da62",
+      "title": "시청까지 가지 않아도 된다…파주 운정민원출장소, 2027년 1월 4일 문 연다",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9fcGEyTmlLYkRVVE0xdDNuYmVJWE5RRHlYeVBvUVcteUY0NzRaYmRoWmVjalN2YWRNLU5jdzhyamZYR3ZMandoYjAwTHI5TzBFUEVGaUlR?oc=5",
+      "source": "뉴스21 통신",
+      "date": "2026-12-22T10:14:04+00:00",
+      "category": "파주 소식",
+      "score": 5
     },
     {
       "id": "192c6a0cd513461a76c43a7a",
@@ -1752,24 +1824,6 @@
       "score": 4
     },
     {
-      "id": "1a9f477fc32f3cb6147ca775",
-      "title": "다음달부터 재개발ㆍ재건축 이주비 대출 한도 늘어난다…담보가치 ‘새 아파트 기준’ 명문화",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBSbmM0NmVBUWZmR01CN2s0R2tUVl9nSXlUSUJrdmpiem9OenlIVDNmVkc1WEx4cGE3azhyQUhGNUJnelNFSlpyTWd4NXhTcTJRV3pMaWdaOFhoaEEzTWNLdWtrUkxpdmZtTHlhdDFrcEI3M1k?oc=5",
-      "source": "대한경제",
-      "date": "2026-12-17T20:00:20+00:00",
-      "category": "정책·금융",
-      "score": 4
-    },
-    {
-      "id": "d279cb14141ff04d1b469ee3",
-      "title": "10년 고정금리 주담대, 이르면 내년 3월 출시",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOdnY4bHRYWG5waFB4MDB4dEQ0dHlXYWNXdzU0NkN0M2F3TXJsWmNZZWtQbER0WkZzcVBtSzg5VGFTWG9MbDh3am1sOVFlZU91em9XMERZY09BczlpWEJZR2locGFVd0RSZHVFSk1xRTNlZzUyMGNYbGJQcWU1OGdUc1hGTElrZ1NmNF82TWtn?oc=5",
-      "source": "조선일보",
-      "date": "2026-12-17T15:32:00+00:00",
-      "category": "정책·금융",
-      "score": 4
-    },
-    {
       "id": "8b73021921025bee07c489b3",
       "title": "[우병탁의 절세통통(㪌通)]아버지 별장 한 채에 날아간 상속공제 6억 원",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE10T1pNa182eVhJZmU2dFhpcGR5TnhVcVhyNjIxM0lCUTZyazFNLXBrcnZPZGV6NmdlN193M0FlSDFnbmVUbjdBbldmWmszc3JFZVpMS0VtMVpGZW9WZHlqMFdveFFUMmFLZ1ExMUdxTXE1NDhydnfSAWZBVV95cUxNTkRIQ1pVZEI4TmgtZ1N5T2kzRWNMV1p0OG84MklvQ0tmSXBMMXNNN0Vaa2hIZkptZGtaUEVDTlVVM0JZQVl5ZnJaNXUzOXNvNlVCUkFSc3N5OFdPQk5GUWQ3TWtTSEE?oc=5",
@@ -1785,15 +1839,6 @@
       "source": "로톡",
       "date": "2026-12-17T14:32:52+00:00",
       "category": "법률",
-      "score": 4
-    },
-    {
-      "id": "42370fd9c3ac1f6c3896c09e",
-      "title": "창원시, 재개발·재건축 정비사업 실태점검 ‘추진위’까지 확대... 연간 점검 대상 2배 늘린다 > 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5hRVdJSXNfNVZ2ZG5FRTFJU0dlQ19VaXpHcVNzcXpleUxDUDZMSHA5MUJfT0xfTU9wXzlGbmpfZ0xtSS1ucUVFMFRXVQ?oc=5",
-      "source": "더코리아",
-      "date": "2026-12-17T14:23:45+00:00",
-      "category": "정책·금융",
       "score": 4
     },
     {
@@ -1821,15 +1866,6 @@
       "source": ":: 위즈경제 ::",
       "date": "2026-12-17T08:00:00+00:00",
       "category": "세금",
-      "score": 4
-    },
-    {
-      "id": "2b86569fac21971f0919c0d3",
-      "title": "서울 노후 주거지 재개발 속도…공공기여·이주 대책이 관건",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE92YTFGOXNYMWRTai12OWN1MWxDZThBOFFIR0dKTWlIUUJ0TW1EUE53czJZdEhuSzhzbzdCZU1PdWRpY1lROGpOb0QwUmlmTjM2MHc?oc=5",
-      "source": "매일경제 마켓",
-      "date": "2026-12-17T07:59:42+00:00",
-      "category": "정책·금융",
       "score": 4
     },
     {
@@ -2292,24 +2328,6 @@
       "score": 4
     },
     {
-      "id": "4e674d3d13772d8c54df126d",
-      "title": "파주 아동1통 주민들 \"지역 개발 위해 종상향 필요\"",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OdjF4ZDRMMEV6NkpXekRQV0JpaWlLdDN6UXR4MXFWdDVnQ1BOOEstSi1MdlpZUk9GckU1ck9ORWwzdFZNbHJlMy1uUnBkMFZBWWRLZC1fdlg1MnduS1lYeGd0Q3RucmZlNmx0RQ?oc=5",
-      "source": "스마트비즈",
-      "date": "2026-12-14T08:55:19+00:00",
-      "category": "파주 소식",
-      "score": 5
-    },
-    {
-      "id": "d63b113a37c90488663fbdf2",
-      "title": "파주시, 지하철 3호선 연장 등 철도망 계획 반영",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBOT19HMW5fNUlPV281bkFseTdFMXByODhjajNOeUJfblItV2NkRVR1Z21PNnltZERsNVdTQjdZZmp0WlNvWEIzWnFNY3pPQUhlc29KdFZWSEQ1T0pCVnB5NEtiWklzLXM?oc=5",
-      "source": "파주에서신문",
-      "date": "2026-12-14T08:00:00+00:00",
-      "category": "파주 소식",
-      "score": 5
-    },
-    {
       "id": "f99be3c729fc8c159e357920",
       "title": "[AI 비즈부동산] 26년 12월 2주차 서울 부동산 실거래 동향",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84cXdUMTBoMHRjOU9mNHVTeTRRNDZwSVZKbFJ3cjVwazc2UU1mcE1WaVJUdTVuZXpBcFNBTGJlTFFjQkN4TWlpNW45RXZpeUpTMFVFT043YTI1LVZiSzF2NW52eTNTQzBPV1Y4NHVaUzkxUlZic3pRclRR?oc=5",
@@ -2326,15 +2344,6 @@
       "date": "2026-12-14T06:20:30+00:00",
       "category": "세금",
       "score": 4
-    },
-    {
-      "id": "97f785bbd5a51d2768cca5dc",
-      "title": "경기 파주 금촌 아동1통 주민, 주변지역과 동일한 제2종 일반주거지역 상향 요구",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1sVWo3TnBjajRwem9hZ0JYcWlLV2VMTnR5RDlvd3VBTjBJZ2ZOSF9UYXc3Zk9WdFRIc2FXQU9yeDBINXVRRGM5WnlLWDdVMUpPRDA2QVh4LU5yNlA3ZXROUzZBT2o?oc=5",
-      "source": "매일일보",
-      "date": "2026-12-14T05:40:27+00:00",
-      "category": "파주 소식",
-      "score": 5
     },
     {
       "id": "965e2b20791c6b912be807c0",
@@ -2747,15 +2756,6 @@
       "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5RXNyU2VTUWlYSmdjWEFRcU9LSnR0NlZFUkVwblJXck1tYWtCUzdQdzBBLVlWeEdINHJ0RC1kMjRzdVc5Y1NRRlNNQndTTnpkZWptV05Hbw?oc=5",
       "source": "로톡",
       "date": "2026-12-06T04:59:19+00:00",
-      "category": "법률",
-      "score": 4
-    },
-    {
-      "id": "49c6d4baeb49bc216c5053c9",
-      "title": "마트 안 점포 권리금 분쟁, ‘회수기회 보호 예외’부터 따져야",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4Mk9VVE9xNTVtVUNJbERMN0Q0NC1NaDBsdlhseDViMjA2c0hjd2lyRnR1S1p5VC1BWWM0OUs0ZmVPdFo1NE9RVEtleVZCVU5PVkVEdE1PdHVtd2cwWmE1b2k1MlFzamFnMzlBYXBB0gFyQVVfeXFMTW10OHU0Ym92RnNSWWI5ZUhPcmtCWnVwMXVsNFJRSHlXc1MwcDFpQUxsSnduUWd4Z1pfeG40ZldYd0E5cXo2STl1Q2dtM1Y1TFpaY25HdXdPaU5kZGJkaGh2Z1NqSW14dFR4NS1OTXRtRVhB?oc=5",
-      "source": "뉴스아이이에스",
-      "date": "2026-12-05T01:47:54+00:00",
       "category": "법률",
       "score": 4
     },
