@@ -1,10 +1,64 @@
 {
-  "updated": "2026-12-31T14:38:31.142990+00:00",
+  "updated": "2027-01-01T02:45:59.102008+00:00",
   "lhOfficial": false,
   "errors": [
-    "LH 공식 API: URLError"
+    "LH 공식 API: HTTPError"
   ],
   "items": [
+    {
+      "id": "712d26e3a580eda894bd5217",
+      "title": "새마을금고, 주담대 규제 완화…실수요자 대출 문턱 낮춘다",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVNnM1djc0VVdNckx6ajFKODQ5WklZQlVMVzNBYUhsTTF6LW9oRWpOaHQ3RXQyaGNfanphZ0pzb3dKZmdtTHk0cS1fOHhRQmQ5akthdG9xV1p0TnAtdlhhV21IM2tkLVlnbk5yNncxYmzSAXRBVV95cUxNZ29ZNUR5NV9oa2RBVUVpc096V0t4eVVCQ0xvdnlxNl9UT2dUMnd0VW5jSHotRnJSQ21ZQ0ZhSHc4OG5HbVRGcjVjbC1LUUtneklGN3p5VnpPWHFXMnhkRlN5S29IOUY2em83dUJ4ZXFkby0tVA?oc=5",
+      "source": "산경투데이",
+      "date": "2027-01-01T01:36:09+00:00",
+      "category": "정책·금융",
+      "score": 4
+    },
+    {
+      "id": "4924a9644bb47d751ffa494d",
+      "title": "홍지선 국토부 장관 '공공·민간 역량 총동원, 주택공급 전격전'",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBIMVZZUTNTclJjeFVNNEVXbXN6T0ZQcjc4ZTZadTdkNV9sd1RGUFY3WUxBYTJia1dKUEFDLW8zN0FUUnFIRjFNUzloVG5iUUhScEJ1Ty1BUmdvR3BNc2xIMGpjRENEc1NOT05lQ3UzWdIBc0FVX3lxTE5SNlpfckxlMXVKcWZyLV9qZVRkOEljc2ZnYjNRdDRCOC1XMEVPc01YbV9NUmJLY3dzOXhXY3EzZjF6ZktOVmpvcEVCRkRhMXlUanRjbU5EZWthN2xkYjY5VU1sNy1rV2p4UkV0d1BLNW9mWWM?oc=5",
+      "source": "세이프타임즈",
+      "date": "2027-01-01T00:21:38+00:00",
+      "category": "정책·금융",
+      "score": 4
+    },
+    {
+      "id": "eebd41180c44806b6ee8e340",
+      "title": "[함영진의 부동산화수분] 새해 부동산 절세 키워드 ‘거주’…'양도세·종부세' 기준 바뀐다",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1NX3A1UkJ3MWg0RDVaSmVSTzZCckJ2bVpOd1VGLVF4QVhBNWtKUk1nYWJnQ01rM05vNEM0Y282TEVLLVlWWGRiNk5kMHJyeUw5djdtallVaFVSLU1CcGpfcE1uVUNsZGh1ZmV3eU1BOGPSAXRBVV95cUxPMjZNUFM0ZjdHZ2RiWXcyOWh6c1JWa2F6M1BNeTQ5a3Q4Yy12Ylc0Z0F1V1hZSTJwaE9sWU1jODRIV2xmV3ItNWtfUGNSZy0tVk5HTnltazBVSENBN2VXcnMweUU3dnBnUVh6WlQzYWxjMGROdQ?oc=5",
+      "source": "주간한국",
+      "date": "2026-12-31T23:30:00+00:00",
+      "category": "세금",
+      "score": 4
+    },
+    {
+      "id": "883ab0f79ae98d6153c57fb6",
+      "title": "경쟁점 알았다는 전 사장 단톡방 대화, 권리금 소송 증거 되나요",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5DWTVoOEhuWFoxazktZkV2aFBXYjlNN2NYUTZLTmhvVmloQjUyRWJrMXgtTXBQVVJxaXZQb0wwa2ZxY055M09uWkttRkxqM2s?oc=5",
+      "source": "로톡",
+      "date": "2026-12-31T23:23:02+00:00",
+      "category": "법률",
+      "score": 4
+    },
+    {
+      "id": "b809e4f266d24222376df3da",
+      "title": "[달라지는 금융정책] ① 대출액 4억·DSR 35% 넘으면 '고위험'...주담대 기준 바뀐다",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0yTGN2MGJGM2xkeFcxSlVjcloyN2cyLVpsRUJwUFBnT3RYbGJMZXZRQ2VJaTBjRmpZSUN3Q2hwbUJFbGVQQUw5dUY3VzJOdEs1M1d1RDRodEJnRzBY?oc=5",
+      "source": "뉴스핌",
+      "date": "2026-12-31T22:00:00+00:00",
+      "category": "정책·금융",
+      "score": 4
+    },
+    {
+      "id": "be572c7af56dfdf19cc7199f",
+      "title": "전세보증금 못 받고, 임차권등기명령 신청부터 반환청구까지",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE11ZjBBOTAyWUxZSlQ2X3R4LU44SUkxZlA1eGVGMFdwUkpIbHE1QUwzY05xOGlXWjYwbVo2aTgwVWRUMWtnM0pJcWV2VGN1aHM?oc=5",
+      "source": "로톡",
+      "date": "2026-12-31T14:22:56+00:00",
+      "category": "법률",
+      "score": 4
+    },
     {
       "id": "d5a206a0e9c7f485f506b888",
       "title": "김경환 주택금융공사 사장 “재건축·재개발 대출보증 신설할 것”",
@@ -870,6 +924,15 @@
       "score": 4
     },
     {
+      "id": "cc77e3a1c6cc5167fdf1ad8e",
+      "title": "세무법인 재경, 부산서 고객 초청 세미나 개최 성료…2027년 절세 전략 제시",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBXU2tOZGZxQlRDS0VWd2VCalY2WVpuU3FURE96NldZZ2pXdGtNYUdiTGdBQ2c1cWhlN0xyUjVxeDgzOVpmVEZacDBDb0NxU1U1dnpCR2FYcnhqYjVkYTQwYkxCTWs5RkN3?oc=5",
+      "source": "공감신문",
+      "date": "2026-12-28T07:48:30+00:00",
+      "category": "세금",
+      "score": 4
+    },
+    {
       "id": "98179a3adfbc8ca60f3667e4",
       "title": "파주시, 1월 4일 운정민원출장소 개소",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAyZ1Rkb2FoNXF1NnFHLXlndFp4UHVxX0FaOVo0VkJIZ3VvTjNrTTJ0WTUxQ0NsbHUzY2lyRlZoMF9wc0VRYnR2ZVhzSHI2ckhvMDROZUZNRFR2YTk0OWplZlZfT3RXbTVISXFF?oc=5",
@@ -1293,15 +1356,6 @@
       "score": 4
     },
     {
-      "id": "f025b1efd4de0ff0c57730e7",
-      "title": "부천시, 재개발·재건축 갈등 예방 ‘전문가지원단’ 확대 운영",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OekdGS0dMZkYyWmZaX2dHM0QwQTZZWTY0b09MdWZSS1Y1ZFA1aWdoMlRyQzJTVmliZTV5MFdWaWlLaG03eklnWmQ1UE9sTmpBdUJCX0YyOUhKVkU?oc=5",
-      "source": "KBS 뉴스",
-      "date": "2026-12-25T07:55:00+00:00",
-      "category": "정책·금융",
-      "score": 4
-    },
-    {
       "id": "2d8e7c6c4c607c831940c14e",
       "title": "고준호, 파주 경의중앙선 지하화 재정부담 우려…“개발 청사진보다 재원 공개가 먼저”",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1ha0pDMkdVTnZnTnhWcFVEUjZoRkI2WUE1bW5kZTVzby01WEFmanpqTFQ5SEhnSXZjSG41b1RFMGUxZndyRVNEZzNSNEFjcXVHM09kQ2RGTXFnbVBnVTJCdTlJOTZnOGFGcURBTG93?oc=5",
@@ -1309,15 +1363,6 @@
       "date": "2026-12-25T05:14:38+00:00",
       "category": "파주 소식",
       "score": 5
-    },
-    {
-      "id": "dee30bc4e8ce3d2b7839f0ec",
-      "title": "재개발·재건축 갈등 예방 나선 부천시...정비사업 전문가지원단 확대",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4VGVCUWljV3BIcU1wRkxTZF91UTZWVzRTZlIxZ01wNS1ZUTRFUUJLZGNxaGMwR1p2alNlQ2pJRmVuY01VTndMakxBVDlBak9DWk9PRlFuRDNkQTA?oc=5",
-      "source": "경기일보",
-      "date": "2026-12-25T05:09:37+00:00",
-      "category": "정책·금융",
-      "score": 4
     },
     {
       "id": "5a602b220697e1e066d27e58",
@@ -1345,15 +1390,6 @@
       "date": "2026-12-25T02:49:27+00:00",
       "category": "파주 소식",
       "score": 5
-    },
-    {
-      "id": "4b8bea6509610a8a99e519c1",
-      "title": "경상남도 재개발·재건축 ‘정비사업 표준정관’ 제정",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WbVZ0bnZxOXNMclg0SGJvV0lvWjJ1VEdhSmRSa2FxQTJrck5zTVZXeGlXSi13NUZ3RE0wSXhrUGZkRXhEWjFPdWVOYWJ1SmRkQUV0WGU3eC1KZ28?oc=5",
-      "source": "KBS 뉴스",
-      "date": "2026-12-25T00:10:00+00:00",
-      "category": "정책·금융",
-      "score": 4
     },
     {
       "id": "78c4b0f215bd8eb9866873d7",
@@ -1534,6 +1570,24 @@
       "date": "2026-12-23T22:00:00+00:00",
       "category": "세금",
       "score": 4
+    },
+    {
+      "id": "e4e0e4b7a99ebfe2e7c9192c",
+      "title": "11월 서울 아파트 매매·전월세 거래량 일제히 급감",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JWmo5WmJVNnlOa2l2UlY2TEFmRWZCY0gyLUwweW5id3c1R0JDaDZkdFNSOUdLdHo0ZzBWNElVdVBnM2ZidkRnTkNKck1hckRuQWtaWTc1ZWwwQlZwbDRuOU5Ib1pJdXAzRDRVQ1Awbm0?oc=5",
+      "source": "신아일보",
+      "date": "2026-12-23T08:12:59+00:00",
+      "category": "시장·거래 동향",
+      "score": 4
+    },
+    {
+      "id": "eea71ea10c06084fc1dbf7e5",
+      "title": "시민기고 - 운정·조리 철도, 꼭 '3호선'과 '통일로선'이어야 할까요?",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1JWURsd3FnUmxmb1ViUFNPeUNESDVxS0taSktJbXREaVFfakRHZ2xiZEJpNElLRkVXRDdUUFczYjRaWGhNZzM0SU9XS2dsaFRDQmhjZzRCdUN0M2VRYVZlTUJQWW9QS0k?oc=5",
+      "source": "파주에서신문",
+      "date": "2026-12-23T08:00:00+00:00",
+      "category": "파주 소식",
+      "score": 5
     },
     {
       "id": "e6250f96d51fdada3c92423d",
@@ -2004,15 +2058,6 @@
       "score": 4
     },
     {
-      "id": "5d30235350dcdb03cd7379fb",
-      "title": "파주시, 운정신도시∼인천공항 공항버스 5800번 개통",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5TU3Q3UlFmQ3c3bGFpUkFqeDd1c0hCWGk1VEJ1SWlYZGctSGlNWTNwTk1uaTdhaXNpR1cxZzZSa1pIYVZGSXphYTVMXzMtWnh4dVZlZTVOU21LQWvSAWBBVV95cUxNcDNrMEtQcE5aeDNELWdMYmJVUFFNMERJX2Fmd0RMWHVsbHdEb215aDRUMFpfeWRVcDFWWmxxOFlTX3NKNE5OVDZFbXVheXlhdGh0N2l1TUYxOFBMVHNfY2c?oc=5",
-      "source": "연합뉴스",
-      "date": "2026-12-22T01:31:23+00:00",
-      "category": "파주 소식",
-      "score": 5
-    },
-    {
       "id": "83f079601246ade9f3139c3b",
       "title": "11월 서울 아파트 매매 3천287건…전월比 26.7% 감소",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFNVdVWVBuVVA4d0dyb0h0TGdNQWNhQWxnYUtFUk9uMEpEeVhHWExybm1qYnpVM2xHb0hyTk0ybnBQTWxWeERvZHgzcUhWUzVzVl9CTlZnLUtPb0pTSzBZ0gFuQVVfeXFMUEpNMUkweVl5WmtsQzFTT3o0am5XejFjOVFrQ2dRSG81RDVEeExNZWtPdmJJd01qU0J5RDRCbkJBWGhoX0F5OFNGMm1ja2VFN2Z1ZlFRNDBKWjFnMUw4YlR0SzFHVllSQW1yQ2tpbVE?oc=5",
@@ -2181,15 +2226,6 @@
       "source": "로톡",
       "date": "2026-12-21T10:00:59+00:00",
       "category": "법률",
-      "score": 4
-    },
-    {
-      "id": "53a26b575b08be09ff3a220a",
-      "title": "신촌 상가 경매 속출…4차례 유찰 끝 반값 낙찰도",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05M20yLUpNZ1czaDgxUnc5dmtnTnNnVmJsM3h2VGRMc0VuLTJNbHlNd2JyTllzRURfQjFGUVMtUFZxMGI2Sk5xaE81X0lRanVJaGN6Wm83UHNEMGZLVnVHQ2lqSkJtUHFS?oc=5",
-      "source": "https://www.2news.co.kr/",
-      "date": "2026-12-21T08:00:00+00:00",
-      "category": "시장·거래 동향",
       "score": 4
     },
     {
@@ -2589,24 +2625,6 @@
       "score": 4
     },
     {
-      "id": "1115cffba543cb21c28f107f",
-      "title": "상가 임대차 묵시적 갱신 계약 해지…통보 시기와 효력 발생 시점은",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ybklNTVROQzBxTW5Mb3NLaXd1UE5KV3c4dEp5OE5oNlNRajJnWXNEWlA1am81R2x2T294TllydkttMGRpZXEyNThuNTMyaDJIRTYzZ0pxSWxSM21iTEFqeWxjZ25xWGsxanVicHl3dTFGZw?oc=5",
-      "source": "스페셜타임스",
-      "date": "2026-12-17T02:23:11+00:00",
-      "category": "법률",
-      "score": 4
-    },
-    {
-      "id": "3472999d529492b34553388a",
-      "title": "[명쾌한 임대차 분쟁 리포트] 소매점으로 임차한 상가에서 주점 영업, 계약해지 가능할까?",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9JbXNtRGNWUnRoaENaSVY0d0FReVlDa29fU2FCcWtMTndtMks1Uzdad0RibW1vRTh5MVlSajlIc19FWHpKa1R1b3lERVJnRXZBaU16Tjk4MWhkdXlVNGfSAWNBVV95cUxPT3VZZ2twaTlyTGxyTC1SbDQ1dXVERDZZTmhucndGYXQ0eDBiX1pjdEtyVmZqQmJZUW1POWFaRHdER0g4S2kyVmZFeDZGYmpjWWZDbS1uMTdNRzczY25nR3R2TWc?oc=5",
-      "source": "스포츠경향",
-      "date": "2026-12-17T02:17:00+00:00",
-      "category": "법률",
-      "score": 4
-    },
-    {
       "id": "62c8408e3de8a22f5d909966",
       "title": "실거주 아니면 '세금 더'.. 종부세 개편에 부동산 시장 긴장 > 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE02dzlVb2h1S09KMm5zcFRpMURrazlFWHI4TndrTGM5SGlzVnA4bzRseGNLS3ZOanEwRmdJWTRQM3BuMjZrcWJXbHB6a1BVZ3Z1eGQxaXMzeHhySVY2bHRVWUpNTUFEM3M?oc=5",
@@ -2720,24 +2738,6 @@
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1HMHY3cmNNYms2ekgxakJxTkFhaFJGZHFodjNCSUh4QzdUdlhrMHRhV0xNQ19mRE5OTlFHZmQzZFV3alVGbElZM2FqTVlPdnpjanFKaWVBQUxFLUdqOWFZ?oc=5",
       "source": "조세일보",
       "date": "2026-12-14T02:39:22+00:00",
-      "category": "세금",
-      "score": 4
-    },
-    {
-      "id": "4032da0449ede5a507e1556b",
-      "title": "부모가 받은 '축의금' 자녀 신혼집 마련에 보태면…\"일단 증여세 대상\"",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0My1IWU41dFl5MllENDNLc011OWtMalEyRkRMalRaTVpnbXZlRDRkRUFDNUo5OGNTaVFzd2pzUEtNMmZZQ0RtQ0hSbHFIb2xmT0ZYZk1IT3pqRXdBUW9tMWZ3?oc=5",
-      "source": "뉴스1",
-      "date": "2026-12-14T00:37:08+00:00",
-      "category": "세금",
-      "score": 4
-    },
-    {
-      "id": "438920e2496ada3708e90d2a",
-      "title": "참여연대 “李 대통령, 보유세 정상화 일관되게 추진해야”",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPS2dLQ0tjcmgzWVVyaHE2bUxNMURrQXdMNFE1bzBtM240a2lsYS0tX0xtSWVVeG1VNm1WNHJIMDBaUnRxRWR4T0phei15T25CQi1BMXg1YXRkd3pJTi1PUzVpZDhoY2NvaVpCS2dhX0pJZUg2YlRPUlhZZGtsa1lJdQ?oc=5",
-      "source": "이데일리",
-      "date": "2026-12-13T13:01:51+00:00",
       "category": "세금",
       "score": 4
     },
